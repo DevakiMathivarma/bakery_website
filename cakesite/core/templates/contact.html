@@ -1,0 +1,462 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Contact • Cherii{% endblock %}
+
+{% block extra_css %}
+<style>
+  body{ background:#fff6ee; }
+
+  .contact-sec{ padding: 26px 18px 42px; }
+  .c-top{
+    text-align:center;
+    margin-bottom: 12px;
+    animation: c-fade .6s ease both;
+  }
+  .c-title{
+    color:#e48947;           /* warm orange */
+    font-weight:700;
+    font-size:24px;
+    letter-spacing:.4px;
+    margin:0 0 6px;
+  }
+  .c-sub{
+    font-size:14px;
+    color:#222;
+    margin:0;
+  }
+
+  /* Two-column: form | image */
+  .c-wrap{
+    max-width:1000px;
+    margin: 10px auto 0;
+    display:grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 50px;
+    align-items:start;
+    animation: c-fade .7s ease .05s both;
+  }
+
+  /* --- Left form styles --- */
+  .c-form .row{ margin-bottom: 14px; }
+  .c-form label{
+    display:block;
+    font-size:18px;
+    color:#111;
+    margin: 4px 0 10px;
+  }
+  .in{
+    width:90%;
+    background:#fff;
+    border:1px solid #e7dcd4;
+    border-radius:8px;
+    padding: 10px 12px;
+    font-size:14px;
+    outline:none;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 0 rgba(0,0,0,.04);
+    transition: border-color .25s ease, box-shadow .25s ease, transform .15s ease;
+  }
+  .in:focus{
+    border-color:#e48947;
+    box-shadow: 0 0 0 3px rgba(228,137,71,.15);
+  }
+  .ta{ resize: vertical; min-height: 96px; }
+
+  /* submit button */
+  .c-submit{
+    margin-top: 6px;
+    display: inline-block;
+    border: none;
+    background: #f0c33a;     /* yellow like screenshot */
+    color:#111;
+    font-weight:600;
+    font-size:14px;
+    padding: 10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    box-shadow: 0 6px 12px rgba(0,0,0,.08);
+    transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+  }
+  .c-submit:hover{ transform: translateY(-2px); box-shadow: 0 10px 20px rgba(0,0,0,.12); }
+  .c-submit:active{ transform: translateY(0); filter: brightness(.98); }
+
+  /* --- Right image card --- */
+  .c-art{
+    margin:0;
+    border-radius:16px;
+   
+    padding: 8px;
+     /* soft peach border like image */
+   
+    transition: transform .35s ease, box-shadow .35s ease;
+    animation: c-fade .7s ease .08s both;
+  }
+  .c-art img{
+    display:block;
+    width:100%;
+    height:auto;
+    border-radius:12px;
+    transform: scale(1);
+    transition: transform .5s ease;
+  }
+  .c-art:hover{ transform: translateY(-4px); box-shadow: 0 16px 36px rgba(0,0,0,.14); }
+  .c-art:hover img{ transform: scale(1.03); }
+
+  /* Responsive */
+  @media (max-width: 980px){
+    .c-wrap{ grid-template-columns: 1fr; }
+  }
+
+  /* Keyframes */
+  @keyframes c-fade{
+    from{ opacity:0; transform: translateY(12px) }
+    to  { opacity:1; transform: translateY(0) }
+  }
+
+  /* Inline errors (Django form errors) */
+  .errorlist{ margin:6px 0 0; padding:0; list-style:none; }
+  .errorlist li{ color:#b00020; font-size:12px; }
+  /* Canvas */
+.branches-sec{
+  background:#fff6ee;
+  padding: 18px 18px 36px;
+  font-family: "Outfit","Poppins",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:#111;
+}
+
+/* Title (lime-gold tone like screenshot) */
+.branches-title{
+  text-align:center;
+  color:#d9c85e;
+  font-weight:700;
+  letter-spacing:.4px;
+  margin: 0 0 12px;
+  font-size: 22px; /* exact heading size */
+  animation: fadeUp .6s ease both;
+}
+
+/* 2-col layout: photos | list */
+.branches-wrap{
+  max-width: 1180px;
+  margin: 0 auto;
+  display:grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 24px;
+  align-items:start;
+}
+
+/* Left gallery */
+.branches-gallery{
+  position: relative;
+  display: grid;
+  gap: 56px;                 /* space between big cards */
+  overflow: visible;         /* let minis stick out */
+}
+
+/* Big photo cards */
+.bcard{
+  position:relative;
+  margin:0;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow: 0 14px 28px rgba(0,0,0,.18);
+  background:#000;
+  transform-origin:center;
+  transition: transform .45s ease, box-shadow .45s ease, filter .45s ease;
+  animation: fadeUp .7s ease both;
+}
+.bcard img{
+  display:block;
+  width:100%;
+  height:auto;
+  transform:scale(1.01);
+  transition: transform .6s ease;
+}
+
+/* Slight natural tilts like the screenshot */
+.tilt1{ transform: rotate(-2deg); }
+.tilt2{ transform: rotate(1.6deg); }
+.tilt3{ transform: rotate(-2.4deg); }
+.pair{
+
+  width:80%;
+  margin: auto;
+  border-radius: 18px;
+  overflow: visible;
+  /* box-shadow: 0 14px 28px rgba(0,0,0,.18);
+  background: #fff6ee;  */
+  transform-origin: center;
+  transition: transform .45s ease, box-shadow .45s ease, filter .45s ease;
+}
+.pair .big{
+    position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  transform: scale(1.01);
+  transition: transform .6s ease;
+}
+
+/* subtle tilts like the screenshot */
+.pair-1{ transform: rotate(-2deg); }
+.pair-2{ transform: rotate(10deg); }
+.pair-3{ transform: rotate(-2.2deg); }
+
+/* the small connector “polaroid” */
+.pair .mini{
+  position: absolute;
+  bottom:20px;
+  width: 34%;                /* small but noticeable */
+  background: #fff;          /* white frame */
+  padding: 6px;              /* frame thickness */
+  border-radius: 10px;
+  box-shadow: 0 12px 24px rgba(0,0,0,.22);
+  z-index:2;
+  transform-origin: center;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.pair-2 .big{
+  z-index: 1;
+  transform: rotate(14deg);
+}
+/* bottom-left for the first pair to bridge to the next big card */
+.pair-1 .mini{
+  left: -12%;
+  bottom: -22%;
+  transform: rotate(-10deg);
+}
+
+/* top-right for the third pair to bridge back the other way */
+.pair-3 .mini{
+  right: -12%;
+  top: -18%;
+  transform: rotate(-12deg);
+}
+
+/* Hover interactions (tasteful) */
+.pair:hover{ transform: translateY(-6px) rotate(0deg); box-shadow: 0 22px 46px rgba(0,0,0,.22); filter: saturate(1.04); }
+.pair:hover .big{ transform: scale(1.05); }
+.pair .mini:hover{ transform: translateY(-3px) scale(1.04) rotate(0deg); box-shadow: 0 18px 36px rgba(0,0,0,.26); }
+
+/* Responsive: keep layout neat on small screens */
+@media (max-width: 980px){
+  .branches-gallery{ gap: 36px; }
+  .pair .mini{
+    width: 38%;
+    left: -8%;
+    right: auto;
+    top: auto;
+    bottom: -16%;
+  }
+  .pair-3 .mini{ right: -8%; left: auto; top: -12%; bottom: auto; }
+}
+/* Polaroids */
+.polaroid{
+  position:absolute;
+  width: 120px;
+  border-radius:8px;
+  box-shadow: 0 10px 20px rgba(0,0,0,.2);
+  transform-origin:center;
+  animation: polaroid-bob 6s ease-in-out 1s infinite;
+}
+.p1{ right:-16px; top:-22px; transform: rotate(10deg); }
+.p2{ left:-14px; top:-18px; transform: rotate(-12deg); }
+
+/* Hover interactions */
+.bcard:hover{
+  transform: translateY(-6px) rotate(0deg);
+  box-shadow: 0 22px 46px rgba(0,0,0,.22);
+  filter: saturate(1.04);
+}
+.bcard:hover img{ transform: scale(1.05); }
+.polaroid:hover{ animation: none; transform: rotate(0deg) translateY(-3px) scale(1.04); }
+
+/* Right list */
+.branches-list ul{
+  margin:0;
+  padding:0;
+  list-style:none;
+  animation: fadeUp .8s ease .05s both;
+}
+.branches-list li{
+  margin: 0 0 14px;
+  font-size: 16.5px;      /* body size close to screenshot */
+  line-height: 1.45;
+}
+.branches-list li strong{
+  font-weight: 700;
+  display:inline-block;
+  margin-bottom: 2px;
+}
+
+/* Micro hover: lift item text slightly */
+.branches-list li:hover{
+  transform: translateX(2px);
+  transition: transform .25s ease;
+}
+
+
+
+/* Keyframes */
+@keyframes fadeUp{
+  from{ opacity:0; transform: translateY(14px) }
+  to  { opacity:1; transform: translateY(0) }
+}
+@keyframes polaroid-bob{
+  0%,100%{ transform: translateY(0) rotate(10deg); }
+  50%    { transform: translateY(-6px) rotate(8deg); }
+}
+
+/* Responsive */
+@media (max-width: 980px){
+  .branches-wrap{ grid-template-columns:1fr; }
+  .polaroid{ display:none; } /* keep layout clean on mobile */
+}
+
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="contact-sec">
+  <div class="c-top">
+    <h2 class="c-title">SEND US A MESSAGE</h2>
+    <p class="c-sub">You can also use the form below to contact us directly. Our team will get back to you within 24 hours.</p>
+  </div>
+
+  <!-- Flash messages -> show JS alert -->
+  {% if messages %}
+    <ul id="flash" style="display:none;">
+      {% for message in messages %}
+        <li data-level="{{ message.tags }}">{{ message }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  <div class="c-wrap">
+    <!-- LEFT: form -->
+    <form class="c-form" method="post" novalidate>
+      {% csrf_token %}
+
+      <div class="row">
+        <label for="id_name">Name*</label>
+        {{ form.name }}
+        {{ form.errors.name }}
+      </div>
+
+      <div class="row">
+        <label for="id_email">E Mail*</label>
+        {{ form.email}}
+        {{ form.errors.email }}
+      </div>
+
+      <div class="row">
+        <label for="id_phone">Phone Number*</label>
+        {{ form.phone}}
+        {{ form.errors.phone }}
+      </div>
+
+      <div class="row">
+        <label for="id_subject">Subject*</label>
+        {{ form.subject }}
+        {{ form.errors.subject }}
+      </div>
+
+      <div class="row">
+        <label for="id_message">Message*</label>
+        {{ form.message}}
+        {{ form.errors.message }}
+      </div>
+
+      <button class="c-submit" type="submit">SEND MESSAGES</button>
+    </form>
+
+    <!-- RIGHT: image -->
+    <figure class="c-art">
+      <img src="{% static 'images/contact.PNG' %}" alt="Count memories not calories art">
+    </figure>
+  </div>
+</section>
+
+<section class="branches-sec">
+  <h2 class="branches-title">OUR BRANCHES ACROSS TAMIL NADU</h2>
+
+  <div class="branches-wrap" id="branchesBlock">
+    <!-- LEFT: stacked images with polaroids -->
+   <!-- LEFT: stacked images with alternating mini "polaroids" -->
+<div class="branches-gallery">
+  <!-- Top big photo with mini on bottom-left -->
+  <figure class="pair pair-1">
+    <img class="big"  src="{% static 'images/contact1.png' %}" alt="Cherii branch display">
+    <img class="mini" src="{% static 'images/contact2.png' %}" alt="">
+  </figure>
+
+  <!-- Middle big photo (no mini here) -->
+  <figure class="pair pair-2">
+    <img class="big" src="{% static 'images/contact3.png' %}" alt="Cherii colourful counter">
+  </figure>
+
+  <!-- Bottom big photo with mini on top-right -->
+  <figure class="pair pair-3">
+    <img class="big"  src="{% static 'images/contact2.png' %}" alt="Cherii cozy wall">
+    <img class="mini" src="{% static 'images/contact3.png' %}" alt="">
+  </figure>
+</div>
+
+
+    <!-- RIGHT: list -->
+    <div class="branches-list">
+      <ul>
+        <li><strong>Chennai</strong><br>No. 45, Anna Salai, T. Nagar, Chennai – 600017</li>
+
+        <li><strong>Coimbatore</strong><br>12, DB Road, RS Puram, Coimbatore – 641002</li>
+
+        <li><strong>Madurai</strong><br>28, KK Nagar Main Road, Madurai – 625020</li>
+
+        <li><strong>Tiruchirappalli (Trichy)</strong><br>7, Salai Road, Thillai Nagar, Trichy – 620018</li>
+
+        <li><strong>Salem</strong><br>15, Five Roads, Fairlands, Salem – 636016</li>
+
+        <li><strong>Tirunelveli</strong><br>11, South Bypass Road, Palayamkottai, Tirunelveli – 627002</li>
+
+        <li><strong>Erode</strong><br>9, Brough Road, Erode – 638001</li>
+
+        <li><strong>Vellore</strong><br>14, Katpadi Road, Gandhi Nagar, Vellore – 632006</li>
+
+        <li><strong>Thoothukudi (Tuticorin)</strong><br>6, Beach Road, Tuticorin – 628001</li>
+
+        <li><strong>Thanjavur</strong><br>10, Medical College Road, Thanjavur – 613004</li>
+
+        <li><strong>Dindigul</strong><br>4, GTN Road, Dindigul – 624005</li>
+
+        <li><strong>Kanchipuram</strong><br>3, Ekambaranathar Sannathi Street, Kanchipuram – 631502</li>
+
+        <li><strong>Karur</strong><br>22, Kovai Road, Karur – 639002</li>
+
+        <li><strong>Nagercoil</strong><br>16, Cape Road, Vadasery, Nagercoil – 629001</li>
+
+        <li><strong>Cuddalore</strong><br>8, Beach Road, Cuddalore – 607001</li>
+
+        <li><strong>Villupuram</strong><br>19, Tindivanam Road, Villupuram – 605602</li>
+
+        <li><strong>Namakkal</strong><br>5, Salem Road, Namakkal – 637001</li>
+
+        <li><strong>Tiruppur</strong><br>20, Avinashi Road, Tiruppur – 641603</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{% if messages %}
+  <script>
+    (function () {
+      var msgs = [{% for m in messages %}"{{ m|escapejs }}",{% endfor %}];
+      if (msgs.length) alert(msgs[0]);
+    })();
+
+  </script>
+{% endif %}
+<!-- Helpers: add_class filter (if you don’t already have it, replace with widgets above) -->
+{% endblock %}
+
+

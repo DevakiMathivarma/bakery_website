@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ category|title }} | Cherii{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/product_category.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="product-list">
+    <h2>{{ category|upper }}</h2>
+    <div class="grid">
+        {% for product in products %}
+        <div class="product-card">
+           <a href="{% url 'product_detail' product.id %}">
+        <img src="{{ product.image_path }}" alt="{{ product.name }}">
+    </a>
+            <a href="{% url 'add_to_wishlist' product.id %}" class="wishlist-btn" title="Add to Wishlist">
+            <i class="fa-solid fa-heart"></i>
+        </a>
+            <div class="info">
+                <h3>{{ product.name|upper }}</h3>
+                <p>FROM: ₹{{ product.price_per_kg }} PER KG</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

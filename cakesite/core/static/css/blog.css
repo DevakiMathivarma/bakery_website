@@ -1,0 +1,224 @@
+
+  /* Page tone like your screenshot */
+  body{ background:#fff6ee; }
+
+body{
+     font-family: "League Spartan", sans-serif;
+}
+  .blog-hero{
+    padding: 28px 20px 56px;
+  }
+
+  /* Top orange heading (center for whole page) */
+  .blog-welcome{
+    text-align:center;
+    color:#e48947;
+    font-weight:700;
+    letter-spacing:.6px;
+    margin: 0 0 22px;
+    font-size: 34px;           /* exact large title look */
+    animation: fadeUp .7s ease both;
+  }
+
+  /* Two-column layout: image left | copy right */
+  .blog-wrap{
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 50px;
+    align-items: center;
+    animation: fadeUp .8s ease .05s both;
+  }
+
+  /* Left image card */
+  .blog-art{
+    width:80%;
+    margin:0;
+    border-radius: 28px;
+    overflow:hidden;
+    box-shadow: 0 12px 28px rgba(0,0,0,.14);
+    background:#fff;
+    transform-origin:center;
+    transition: transform .45s ease, box-shadow .45s ease;
+  }
+  .blog-art img{
+    display:block;
+    width:100%;
+    height:auto;
+    transform: scale(1) translateZ(0);
+    transition: transform .6s ease;
+  }
+  .blog-art:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.18);
+  }
+  .blog-art:hover img{
+    transform: scale(1.04);
+  }
+
+  /* Right copy (centered like screenshot) */
+  .blog-copy{
+    text-align:center;
+    color:#0f0f0f;
+  }
+  .blog-headline{
+    margin: 0 0 18px;
+    font-size: 30px;           /* exact headline feel */
+    font-weight: 500;
+    line-height: 1.15;
+    animation: fadeUp .85s ease .1s both;
+  }
+  .blog-text{
+    margin: 0 auto;
+    max-width: 800px;
+    font-size: 22px;  
+    font-weight: 500;         /* exact paragraph size */
+    line-height: 1.40;
+    animation: fadeUp .9s ease .15s both;
+  }
+
+  /* Small hover micro-interactions for text */
+  .blog-headline:hover{ transform: translateY(-2px); transition: transform .25s ease; }
+  .blog-text:hover{ text-shadow: 0 0 1px rgba(0,0,0,.08); }
+
+  /* Responsive stack */
+  @media (max-width: 1000px){
+    .blog-welcome{ font-size: 36px; }
+    .blog-wrap{ grid-template-columns: 1fr; gap: 22px; }
+    .blog-headline{ font-size: 28px; }
+    .blog-text{ font-size: 18px; }
+  }
+
+  /* Entrance keyframes */
+  @keyframes fadeUp{
+    from{ opacity:0; transform: translateY(14px) }
+    to{   opacity:1; transform: translateY(0) }
+  }
+  /* -------------blog find section styling -----------*/
+  /* --- Layout wrapper --- */
+.blog-find{
+  background:#fff6ee;               /* same warm cream as your pages */
+  padding: 16px 18px 34px;
+   font-family: "League Spartan", sans-serif;
+  color:#121212;
+}
+
+.blog-find-wrap{
+  max-width: 1100px;
+  margin: 0 auto 14px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;   /* text | image */
+  gap: 26px;
+  align-items: start;
+  animation: bf-fadeUp .6s ease both;
+}
+
+/* --- Left column --- */
+.bf-left{ padding: 8px 4px; }
+
+/* Orange lead like screenshot */
+.bf-lead{
+  margin: 0 0 20px;
+  font-weight: 700;
+  color:#e48947;                     /* bakery orange */
+  font-size: 30px;                   /* title size */
+  letter-spacing:.2px;
+  animation: bf-fadeUp .7s ease .02s both;
+}
+
+/* Items */
+.bf-item{ 
+  margin: 14px 0 18px;
+  animation: bf-fadeUp .7s ease both;
+}
+.bf-item:nth-of-type(1){ animation-delay: .05s; }
+.bf-item:nth-of-type(2){ animation-delay: .12s; }
+.bf-item:nth-of-type(3){ animation-delay: .19s; }
+.bf-item:nth-of-type(4){ animation-delay: .26s; }
+.bf-item:nth-of-type(5){ animation-delay: .33s; }
+
+/* Orange subheads */
+.bf-item h4{
+  margin: 0 0 30px;
+  font-size: 26px;                   /* subhead size */
+  line-height: 1.2;
+  color:#e48947;
+  font-weight: 700;
+  display:inline-block;
+  position: relative;
+  transition: transform .25s ease;
+}
+.bf-item h4::after{
+  content:"";
+  position:absolute;
+  left:0; bottom:-4px;
+  width:0; height:2px;
+  background:#e48947;
+  border-radius:2px;
+  transition: width .35s ease;
+}
+.bf-item:hover h4{ transform: translateY(-1px); }
+.bf-item:hover h4::after{ width:100%; }
+
+/* Descriptions */
+.bf-item p{
+  margin: 0;
+  font-size: 24px;    
+  font-weight: 600;             /* body size close to screenshot */
+  line-height: 1.2;
+  color:#222;
+}
+
+/* --- Right image card --- */
+.bf-art{
+  margin:0;
+  background:#fff;
+  border-radius: 26px;
+  overflow:hidden;
+  box-shadow: 0 10px 22px rgba(0,0,0,.12);
+  animation: bf-fadeUp .7s ease .08s both;
+  transform-origin:center;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+.bf-art img{
+  display:block;
+  width:100%;
+  height:auto;
+  transform: scale(1) translateZ(0);
+  transition: transform .6s ease;
+}
+.bf-art:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(0,0,0,.16);
+}
+.bf-art:hover img{
+  transform: scale(1.04);
+}
+
+/* --- Bottom centered note --- */
+.bf-note{
+  max-width: 1080px;
+  margin: 8px auto 0;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.55;
+  color:#89674e;
+  animation: bf-fadeUp .7s ease .15s both;
+}
+
+/* --- Keyframes --- */
+@keyframes bf-fadeUp{
+  from{ opacity:0; transform: translateY(12px) }
+  to  { opacity:1; transform: translateY(0) }
+}
+
+/* --- Responsive --- */
+@media (max-width: 980px){
+  .blog-find-wrap{ grid-template-columns: 1fr; gap:18px; }
+  .bf-lead{ font-size:20px; }
+  .bf-item h4{ font-size:17px; }
+  .bf-item p{ font-size:15px; }
+}
+

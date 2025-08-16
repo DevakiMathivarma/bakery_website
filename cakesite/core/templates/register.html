@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Register • Cherii{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/login.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="auth-wrap">
+  <div class="tabbar">
+    <a href="{% url 'login' %}" class="tab"><i><img src="{% static 'images/login1.PNG' %}" alt="Chocolate cake slice"></i> Login</a>
+    <a href="{% url 'register' %}" class="tab right active"><i class="fa-solid fa-user"></i>
+       Register</a>
+  </div>
+
+  <div class="grid">
+    <!-- LEFT: tilted image -->
+    <div class="cake-card" style="transform:rotate(-8deg)">
+      <div class="inner" style="transform:rotate(8deg)">
+        <img src="{% static 'images/login.PNG' %}" alt="Chocolate cake slice">
+      </div>
+    </div>
+
+    <!-- RIGHT: form -->
+    <form method="post" class="auth-form">
+      {% csrf_token %}
+
+      <label for="{{ form.email.id_for_label }}">E-Mail</label>
+      {{ form.email }}
+      {% if form.email.errors %}
+        <div class="errorlist">{{ form.email.errors }}</div>
+      {% endif %}
+
+      <label for="{{ form.password1.id_for_label }}">Password</label>
+      {{ form.password1 }}
+      {% if form.password1.errors %}
+        <div class="errorlist">{{ form.password1.errors }}</div>
+      {% endif %}
+
+      <div class="row2">
+        <div>
+          <label for="{{ form.first_name.id_for_label }}">First Name</label>
+          {{ form.first_name }}
+          {% if form.first_name.errors %}
+            <div class="errorlist">{{ form.first_name.errors }}</div>
+          {% endif %}
+        </div>
+        <div>
+          <label for="{{ form.last_name.id_for_label }}">Last Name</label>
+          {{ form.last_name }}
+          {% if form.last_name.errors %}
+            <div class="errorlist">{{ form.last_name.errors }}</div>
+          {% endif %}
+        </div>
+      </div>
+
+      <label for="{{ form.password2.id_for_label }}">Confirm Password</label>
+      {{ form.password2 }}
+      {% if form.password2.errors %}
+        <div class="errorlist">{{ form.password2.errors }}</div>
+      {% endif %}
+
+      <div style="margin:12px 0;">
+        {{ form.agree }} 
+        <span>I Have Read And Agree To The 
+          <a href="#" style="color:#e48947;font-weight:700">Terms</a> 
+          And 
+          <a href="#" style="color:#e48947;font-weight:700">Privacy Policy</a>
+        </span>
+      </div>
+
+      <button type="submit" class="auth-cta">Register</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

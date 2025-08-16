@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Wishlist | Cherii{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/wishlist.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="wishlist-section">
+    <div class="wishlist-header">
+        <h2>MY WISHLIST</h2>
+        <div class="wishlist-actions">
+            <a href="{% url 'remove_all_wishlist' %}" class="btn-remove-all">REMOVE ALL</a>
+            <a href="{% url 'product_category' category='cakes' %}" class="btn-next">CONTINUE SHOPPING</a>
+        </div>
+    </div>
+
+    <div class="wishlist-grid">
+        {% for product in products %}
+        <div class="wishlist-card">
+            <div class="img-container">
+               <div class="product-card">
+           <a href="{% url 'product_detail' product.id %}">
+        <img src="{{ product.image_path }}" alt="{{ product.name }}">
+                <a href="{% url 'remove_from_wishlist' product.id %}" class="wishlist-heart">
+                    <i class="fa-solid fa-heart"></i>
+                </a>
+            </div>
+            <div class="wishlist-info">
+                <h3>{{ product.name|upper }}</h3>
+                <p>FROM: ₹{{ product.price_per_kg }} PER KG</p>
+            </div>
+        </div>
+        {% empty %}
+        <p class="empty-text">Your wishlist is empty.</p>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

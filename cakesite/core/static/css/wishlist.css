@@ -1,0 +1,90 @@
+body {
+    background-color: #f8f0e8; /* light cream background like your screenshot */
+}
+
+.wishlist-section {
+    padding: 20px 40px;
+}
+
+.wishlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.wishlist-header h2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.wishlist-actions a {
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.btn-remove-all {
+    background-color: #f3d470; /* gold color */
+    color: black;
+}
+
+.btn-next {
+    background-color: white;
+    border: 1px solid gold;
+    color: black;
+}
+
+.wishlist-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.wishlist-card {
+    width: 240px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.img-container {
+    position: relative;
+}
+
+.img-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.wishlist-heart {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    color: red;
+    text-decoration: none;
+}
+
+.wishlist-info {
+    padding: 10px;
+}
+
+.wishlist-info h3 {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.empty-text {
+    text-align: center;
+    font-size: 1rem;
+    color: gray;
+}

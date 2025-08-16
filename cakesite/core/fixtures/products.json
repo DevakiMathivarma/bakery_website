@@ -1,0 +1,1838 @@
+[
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Chocolate Truffle Pastry",
+      "category": "Pastries",
+      "price_per_kg": "600",
+      "original_price_per_kg": "650",
+      "description": "Chocolate Truffle Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Black Forest Pastry",
+      "category": "Pastries",
+      "price_per_kg": "600",
+      "original_price_per_kg": "700",
+      "description": "Black Forest Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p2.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Red Velvet Pastry",
+      "category": "Pastries",
+      "price_per_kg": "700",
+      "original_price_per_kg": "750",
+      "description": "Red Velvet Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 17,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Butterscotch Pastry",
+      "category": "Pastries",
+      "price_per_kg": "500",
+      "original_price_per_kg": "600",
+      "description": "Butterscotch Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 19,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNGg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Pineapple Pastry",
+      "category": "Pastries",
+      "price_per_kg": "700",
+      "original_price_per_kg": "850",
+      "description": "Pineapple Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Strawberry Pastry",
+      "category": "Pastries",
+      "price_per_kg": "700",
+      "original_price_per_kg": "750",
+      "description": "Strawberry Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 18,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Blueberry Pastry",
+      "category": "Pastries",
+      "price_per_kg": "750",
+      "original_price_per_kg": "850",
+      "description": "Blueberry Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 10,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Coffee Mocha Pastry",
+      "category": "Pastries",
+      "price_per_kg": "650",
+      "original_price_per_kg": "800",
+      "description": "Coffee Mocha Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 11,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Oreo Pastry",
+      "category": "Pastries",
+      "price_per_kg": "650",
+      "original_price_per_kg": "750",
+      "description": "Oreo Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 16,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Tiramisu Pastry",
+      "category": "Pastries",
+      "price_per_kg": "500",
+      "original_price_per_kg": "550",
+      "description": "Tiramisu Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 10,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mango Delight Pastry",
+      "category": "Pastries",
+      "price_per_kg": "700",
+      "original_price_per_kg": "750",
+      "description": "Mango Delight Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 13,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mixed Fruit Pastry",
+      "category": "Pastries",
+      "price_per_kg": "750",
+      "original_price_per_kg": "850",
+      "description": "Mixed Fruit Pastry is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/p1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Assorted Chocolate Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "800",
+      "original_price_per_kg": "850",
+      "description": "Assorted Chocolate Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/g1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Premium Dry Fruits Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "750",
+      "original_price_per_kg": "800",
+      "description": "Premium Dry Fruits Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 7,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/premium_dry_fruits_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Luxury Truffle Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "800",
+      "original_price_per_kg": "900",
+      "description": "Luxury Truffle Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 8,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/luxury_truffle_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mixed Cookies Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "500",
+      "original_price_per_kg": "650",
+      "description": "Mixed Cookies Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 19,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/mixed_cookies_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Festive Sweets Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "750",
+      "original_price_per_kg": "900",
+      "description": "Festive Sweets Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/festive_sweets_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Gourmet Biscuit Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "650",
+      "original_price_per_kg": "750",
+      "description": "Gourmet Biscuit Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 5,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/gourmet_biscuit_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Celebration Hamper Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "600",
+      "original_price_per_kg": "650",
+      "description": "Celebration Hamper Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 10,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/celebration_hamper_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Signature Pralines Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "500",
+      "original_price_per_kg": "600",
+      "description": "Signature Pralines Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 13,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/signature_pralines_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Deluxe Nuts & Berries Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "750",
+      "original_price_per_kg": "850",
+      "description": "Deluxe Nuts & Berries Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 12,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/deluxe_nuts_berries_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Tea & Snacks Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "550",
+      "original_price_per_kg": "600",
+      "description": "Tea & Snacks Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 17,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/tea_snacks_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Exotic Fruits Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "700",
+      "original_price_per_kg": "800",
+      "description": "Exotic Fruits Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/exotic_fruits_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Customized Gift Box",
+      "category": "Gift Box",
+      "price_per_kg": "700",
+      "original_price_per_kg": "850",
+      "description": "Customized Gift Box is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 15,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/customized_gift_box.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Veg Puff",
+      "category": "Sevories",
+      "price_per_kg": "700",
+      "original_price_per_kg": "850",
+      "description": "Veg Puff is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 7,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/veg_puff.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Paneer Puff",
+      "category": "Sevories",
+      "price_per_kg": "750",
+      "original_price_per_kg": "850",
+      "description": "Paneer Puff is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 11,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/paneer_puff.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Chicken Puff",
+      "category": "Sevories",
+      "price_per_kg": "550",
+      "original_price_per_kg": "600",
+      "description": "Chicken Puff is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 8,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/chicken_puff.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Spinach & Cheese Roll",
+      "category": "Sevories",
+      "price_per_kg": "600",
+      "original_price_per_kg": "700",
+      "description": "Spinach & Cheese Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 12,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/spinach_cheese_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Corn & Cheese Pocket",
+      "category": "Sevories",
+      "price_per_kg": "700",
+      "original_price_per_kg": "750",
+      "description": "Corn & Cheese Pocket is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 18,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/corn_cheese_pocket.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Sausage Roll",
+      "category": "Sevories",
+      "price_per_kg": "650",
+      "original_price_per_kg": "700",
+      "description": "Sausage Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 17,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/sausage_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mushroom Puff",
+      "category": "Sevories",
+      "price_per_kg": "650",
+      "original_price_per_kg": "700",
+      "description": "Mushroom Puff is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/mushroom_puff.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Egg Puff",
+      "category": "Sevories",
+      "price_per_kg": "500",
+      "original_price_per_kg": "650",
+      "description": "Egg Puff is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 9,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/egg_puff.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Vegetable Patty",
+      "category": "Sevories",
+      "price_per_kg": "750",
+      "original_price_per_kg": "900",
+      "description": "Vegetable Patty is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 19,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/vegetable_patty.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Cheese Garlic Bread Stick",
+      "category": "Sevories",
+      "price_per_kg": "550",
+      "original_price_per_kg": "600",
+      "description": "Cheese Garlic Bread Stick is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/cheese_garlic_bread_stick.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Pizza Puff",
+      "category": "Sevories",
+      "price_per_kg": "500",
+      "original_price_per_kg": "550",
+      "description": "Pizza Puff is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 12,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/pizza_puff.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mini Quiche",
+      "category": "Sevories",
+      "price_per_kg": "700",
+      "original_price_per_kg": "850",
+      "description": "Mini Quiche is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 17,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/mini_quiche.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "White Bread Loaf",
+      "category": "Breads",
+      "price_per_kg": "600",
+      "original_price_per_kg": "750",
+      "description": "White Bread Loaf is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/white_bread_loaf.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Whole Wheat Bread Loaf",
+      "category": "Breads",
+      "price_per_kg": "800",
+      "original_price_per_kg": "950",
+      "description": "Whole Wheat Bread Loaf is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/whole_wheat_bread_loaf.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Multigrain Bread Loaf",
+      "category": "Breads",
+      "price_per_kg": "650",
+      "original_price_per_kg": "750",
+      "description": "Multigrain Bread Loaf is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 16,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/multigrain_bread_loaf.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Brown Bread Loaf",
+      "category": "Breads",
+      "price_per_kg": "800",
+      "original_price_per_kg": "850",
+      "description": "Brown Bread Loaf is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 8,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/brown_bread_loaf.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Garlic Bread Loaf",
+      "category": "Breads",
+      "price_per_kg": "750",
+      "original_price_per_kg": "850",
+      "description": "Garlic Bread Loaf is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 18,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/garlic_bread_loaf.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Baguette",
+      "category": "Breads",
+      "price_per_kg": "700",
+      "original_price_per_kg": "800",
+      "description": "Baguette is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/baguette.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Ciabatta",
+      "category": "Breads",
+      "price_per_kg": "600",
+      "original_price_per_kg": "650",
+      "description": "Ciabatta is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 15,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/ciabatta.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Focaccia Bread",
+      "category": "Breads",
+      "price_per_kg": "800",
+      "original_price_per_kg": "850",
+      "description": "Focaccia Bread is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 16,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/focaccia_bread.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Brioche Loaf",
+      "category": "Breads",
+      "price_per_kg": "800",
+      "original_price_per_kg": "850",
+      "description": "Brioche Loaf is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 8,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/brioche_loaf.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Sourdough Bread",
+      "category": "Breads",
+      "price_per_kg": "800",
+      "original_price_per_kg": "900",
+      "description": "Sourdough Bread is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 8,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/sourdough_bread.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Pav Buns",
+      "category": "Breads",
+      "price_per_kg": "800",
+      "original_price_per_kg": "900",
+      "description": "Pav Buns is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 5,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/pav_buns.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Dinner Rolls",
+      "category": "Breads",
+      "price_per_kg": "500",
+      "original_price_per_kg": "600",
+      "description": "Dinner Rolls is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/dinner_rolls.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Vanilla Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "750",
+      "original_price_per_kg": "800",
+      "description": "Vanilla Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 19,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/vanilla_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Chocolate Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "650",
+      "original_price_per_kg": "750",
+      "description": "Chocolate Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 10,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/chocolate_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Strawberry Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "700",
+      "original_price_per_kg": "850",
+      "description": "Strawberry Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 12,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/strawberry_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Blueberry Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "800",
+      "original_price_per_kg": "900",
+      "description": "Blueberry Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 19,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/blueberry_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mango Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "800",
+      "original_price_per_kg": "900",
+      "description": "Mango Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 13,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/mango_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Coffee Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "750",
+      "original_price_per_kg": "800",
+      "description": "Coffee Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/coffee_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Black Forest Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "800",
+      "original_price_per_kg": "900",
+      "description": "Black Forest Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 18,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/black_forest_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Red Velvet Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "550",
+      "original_price_per_kg": "600",
+      "description": "Red Velvet Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 5,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/red_velvet_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Pineapple Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "750",
+      "original_price_per_kg": "850",
+      "description": "Pineapple Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 11,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/pineapple_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Butterscotch Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "650",
+      "original_price_per_kg": "700",
+      "description": "Butterscotch Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/butterscotch_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Oreo Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "650",
+      "original_price_per_kg": "800",
+      "description": "Oreo Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 16,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/oreo_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mixed Fruit Cream Roll",
+      "category": "Cream Roll",
+      "price_per_kg": "600",
+      "original_price_per_kg": "700",
+      "description": "Mixed Fruit Cream Roll is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 12,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/mixed_fruit_cream_roll.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Classic Salted Potato Chips",
+      "category": "Chips",
+      "price_per_kg": "600",
+      "original_price_per_kg": "750",
+      "description": "Classic Salted Potato Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 7,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/classic_salted_potato_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Masala Potato Chips",
+      "category": "Chips",
+      "price_per_kg": "650",
+      "original_price_per_kg": "750",
+      "description": "Masala Potato Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 15,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/masala_potato_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Peri Peri Potato Chips",
+      "category": "Chips",
+      "price_per_kg": "750",
+      "original_price_per_kg": "900",
+      "description": "Peri Peri Potato Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 11,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/peri_peri_potato_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Sour Cream & Onion Chips",
+      "category": "Chips",
+      "price_per_kg": "500",
+      "original_price_per_kg": "600",
+      "description": "Sour Cream & Onion Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 15,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/sour_cream_onion_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Barbecue Chips",
+      "category": "Chips",
+      "price_per_kg": "700",
+      "original_price_per_kg": "800",
+      "description": "Barbecue Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 17,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/barbecue_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Tomato Tango Chips",
+      "category": "Chips",
+      "price_per_kg": "800",
+      "original_price_per_kg": "950",
+      "description": "Tomato Tango Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/tomato_tango_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Cheese Flavored Chips",
+      "category": "Chips",
+      "price_per_kg": "550",
+      "original_price_per_kg": "650",
+      "description": "Cheese Flavored Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 5,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/cheese_flavored_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Jalapeno Potato Chips",
+      "category": "Chips",
+      "price_per_kg": "650",
+      "original_price_per_kg": "800",
+      "description": "Jalapeno Potato Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/jalapeno_potato_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Sweet Chili Chips",
+      "category": "Chips",
+      "price_per_kg": "750",
+      "original_price_per_kg": "850",
+      "description": "Sweet Chili Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 17,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/sweet_chili_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Multigrain Chips",
+      "category": "Chips",
+      "price_per_kg": "550",
+      "original_price_per_kg": "700",
+      "description": "Multigrain Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 15,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/multigrain_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Banana Chips",
+      "category": "Chips",
+      "price_per_kg": "600",
+      "original_price_per_kg": "750",
+      "description": "Banana Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 7,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/banana_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Tapioca Chips",
+      "category": "Chips",
+      "price_per_kg": "700",
+      "original_price_per_kg": "750",
+      "description": "Tapioca Chips is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/tapioca_chips.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Milk Chocolate Bar",
+      "category": "Chocolates",
+      "price_per_kg": "600",
+      "original_price_per_kg": "750",
+      "description": "Milk Chocolate Bar is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 11,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/milk_chocolate_bar.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Dark Chocolate Bar",
+      "category": "Chocolates",
+      "price_per_kg": "500",
+      "original_price_per_kg": "600",
+      "description": "Dark Chocolate Bar is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/dark_chocolate_bar.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "White Chocolate Bar",
+      "category": "Chocolates",
+      "price_per_kg": "550",
+      "original_price_per_kg": "600",
+      "description": "White Chocolate Bar is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/white_chocolate_bar.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Hazelnut Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "650",
+      "original_price_per_kg": "750",
+      "description": "Hazelnut Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 7,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/hazelnut_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Almond Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "800",
+      "original_price_per_kg": "850",
+      "description": "Almond Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 10,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/almond_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Fruit & Nut Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "650",
+      "original_price_per_kg": "750",
+      "description": "Fruit & Nut Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 6,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/fruit_nut_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Caramel Filled Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "550",
+      "original_price_per_kg": "650",
+      "description": "Caramel Filled Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 12,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/caramel_filled_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mint Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "550",
+      "original_price_per_kg": "600",
+      "description": "Mint Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 16,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/mint_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Truffle Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "550",
+      "original_price_per_kg": "600",
+      "description": "Truffle Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 5,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/truffle_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Praline Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "700",
+      "original_price_per_kg": "850",
+      "description": "Praline Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 19,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/praline_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Orange Flavored Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "750",
+      "original_price_per_kg": "900",
+      "description": "Orange Flavored Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/orange_flavored_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Coffee Flavored Chocolate",
+      "category": "Chocolates",
+      "price_per_kg": "550",
+      "original_price_per_kg": "700",
+      "description": "Coffee Flavored Chocolate is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/coffee_flavored_chocolate.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Milk Rusk",
+      "category": "Rusk",
+      "price_per_kg": "600",
+      "original_price_per_kg": "650",
+      "description": "Milk Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 17,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/milk_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Elaichi Rusk",
+      "category": "Rusk",
+      "price_per_kg": "700",
+      "original_price_per_kg": "750",
+      "description": "Elaichi Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 11,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/elaichi_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Suji Rusk",
+      "category": "Rusk",
+      "price_per_kg": "750",
+      "original_price_per_kg": "850",
+      "description": "Suji Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 10,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/suji_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Atta Rusk",
+      "category": "Rusk",
+      "price_per_kg": "600",
+      "original_price_per_kg": "750",
+      "description": "Atta Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 15,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/atta_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Butter Rusk",
+      "category": "Rusk",
+      "price_per_kg": "500",
+      "original_price_per_kg": "550",
+      "description": "Butter Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 7,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/butter_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Jeera Rusk",
+      "category": "Rusk",
+      "price_per_kg": "550",
+      "original_price_per_kg": "600",
+      "description": "Jeera Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/jeera_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Almond Rusk",
+      "category": "Rusk",
+      "price_per_kg": "800",
+      "original_price_per_kg": "950",
+      "description": "Almond Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 8,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/almond_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Cashew Rusk",
+      "category": "Rusk",
+      "price_per_kg": "800",
+      "original_price_per_kg": "950",
+      "description": "Cashew Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 17,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/cashew_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Multigrain Rusk",
+      "category": "Rusk",
+      "price_per_kg": "500",
+      "original_price_per_kg": "550",
+      "description": "Multigrain Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 11,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/multigrain_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Honey Rusk",
+      "category": "Rusk",
+      "price_per_kg": "500",
+      "original_price_per_kg": "600",
+      "description": "Honey Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 14,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/honey_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Chocolate Rusk",
+      "category": "Rusk",
+      "price_per_kg": "800",
+      "original_price_per_kg": "850",
+      "description": "Chocolate Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 19,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/chocolate_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Coconut Rusk",
+      "category": "Rusk",
+      "price_per_kg": "800",
+      "original_price_per_kg": "900",
+      "description": "Coconut Rusk is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 15,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/coconut_rusk.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Chocolate Chip Muffin",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "700",
+      "original_price_per_kg": "800",
+      "description": "Chocolate Chip Muffin is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 18,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/chocolate_chip_muffin.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Blueberry Muffin",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "500",
+      "original_price_per_kg": "600",
+      "description": "Blueberry Muffin is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 9,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/blueberry_muffin.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Banana Walnut Muffin",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "500",
+      "original_price_per_kg": "550",
+      "description": "Banana Walnut Muffin is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 16,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/banana_walnut_muffin.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Double Chocolate Muffin",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "750",
+      "original_price_per_kg": "900",
+      "description": "Double Chocolate Muffin is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 7,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/double_chocolate_muffin.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Red Velvet Muffin",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "800",
+      "original_price_per_kg": "850",
+      "description": "Red Velvet Muffin is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 11,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/red_velvet_muffin.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Lemon Poppy Seed Muffin",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "600",
+      "original_price_per_kg": "650",
+      "description": "Lemon Poppy Seed Muffin is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 15,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/lemon_poppy_seed_muffin.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Classic Plum Cake",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "700",
+      "original_price_per_kg": "850",
+      "description": "Classic Plum Cake is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 5,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/classic_plum_cake.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Rich Dry Fruit Cake",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "500",
+      "original_price_per_kg": "650",
+      "description": "Rich Dry Fruit Cake is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/rich_dry_fruit_cake.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Tropical Fruit Cake",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "600",
+      "original_price_per_kg": "750",
+      "description": "Tropical Fruit Cake is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 8,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/tropical_fruit_cake.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Dates & Walnut Cake",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "700",
+      "original_price_per_kg": "800",
+      "description": "Dates & Walnut Cake is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 13,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/dates_walnut_cake.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Orange Marmalade Cake",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "650",
+      "original_price_per_kg": "750",
+      "description": "Orange Marmalade Cake is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 8,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/orange_marmalade_cake.jpg"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Christmas Special Fruit Cake",
+      "category": "Muffins & Fruit Cake",
+      "price_per_kg": "700",
+      "original_price_per_kg": "850",
+      "description": "Christmas Special Fruit Cake is a delightful treat, perfect for all occasions. Rich in flavor and crafted with care, it offers a satisfying experience in every bite.",
+      "nutrition": "Per 100g: Energy 350kcal, Protein 5g, Fat 18g, Carbs 45g.",
+      "ingredients": "Wheat flour, sugar, butter, eggs, milk, flavoring agents.",
+      "allergies": "Contains gluten, dairy, eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 19,
+      "is_wishlisted": false,
+      "image_path": "/static/images/products/christmas_special_fruit_cake.jpg"
+    }
+  }
+]

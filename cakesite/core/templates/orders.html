@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<style>
+    .order-complete-wrap {
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .breadcrumb {
+        font-size: 16px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        text-align: left;
+    }
+    .breadcrumb span {
+        color: #000;
+    }
+    .breadcrumb .sep {
+        margin: 0 6px;
+    }
+    .confetti-img {
+        max-width: 320px;
+        margin: 0 auto 20px;
+        display: block;
+    }
+    .order-id {
+        font-size: 16px;
+        font-weight: 500;
+        margin-bottom: 12px;
+    }
+    .order-title {
+        font-size: 28px;
+        font-weight: 600;
+        color: #0b2150;
+        margin-bottom: 12px;
+    }
+    .order-text {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #7a7d94;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="order-complete-wrap">
+
+   
+
+    <!-- Confetti Image -->
+    <img src="{% static 'images/giffiti.PNG' %}" alt="Order Complete" class="confetti-img">
+    
+
+
+    <!-- Order ID -->
+    <div class="order-id">Order ID: {{ order_id|default:"OCD1232" }}</div>
+
+    <!-- Title -->
+    <div class="order-title">Your Order Is Completed!</div>
+
+    <!-- Text -->
+    <p class="order-text">
+        Thank you for your order! Your order is being processed and will be completed within 3–6 hours. 
+        You will receive an email confirmation when your order is completed.
+    </p>
+
+</div>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Our Products | Cherii{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/products.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="product-categories">
+    <h2>OUR PRODUCTS</h2>
+    <div class="grid">
+        {% for cat in categories %}
+        <a href="{% url 'product_category' cat.category %}" class="category-card">
+            <img src="{% static 'images/'|add:cat.category|lower|add:'.jpg' %}" alt="{{ cat.category }}">
+            <div class="overlay">
+                <h3>{{ cat.category|upper }}</h3>
+                <p>{{ cat.category|length }} TYPES</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

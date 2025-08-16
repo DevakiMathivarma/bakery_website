@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ product.name }} | Cherii{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/product_detail.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="product-detail">
+    <div class="product-wrapper">
+        <!-- LEFT: Image + Pincode/Icons -->
+        <div class="product-image fade-in">
+            <img src="{{ product.image_path }}" alt="{{ product.name }}">
+
+            <!-- Pincode & Icons moved under image -->
+            <div class="pincode-box under-image">
+                <label>ENTER YOUR PINCODE*</label>
+                <input type="text" placeholder="e.g. 560001">
+            </div>
+
+            <div class="icons under-image">
+                <div><img src="{% static 'icons/secure.svg' %}"> 100% secure payment</div>
+                <div><img src="{% static 'icons/time.svg' %}"> 24 hour preparation time</div>
+                <div><img src="{% static 'icons/veg.svg' %}"> 100% vegetarian</div>
+            </div>
+            <p class="note under-image">** Note that all orders will be dispatched after 24 hours **</p>
+        </div>
+
+        <!-- RIGHT: Details -->
+        <div class="product-info slide-in">
+            <p class="brand">Cherii bakery</p>
+            <h1 class="product-title">{{ product.name|upper }}</h1>
+            <p class="product-desc">{{ product.description }}</p>
+
+            <h2 class="price">₹ {{ product.price_per_kg }} <span>INCL. OF ALL TAXES</span></h2>
+
+            <!-- Weight Selection -->
+            <div class="weight-options">
+                <span>WEIGHT:</span>
+                {% for w in weight_options %}
+                    <button type="button" class="weight-btn" data-weight="{{ w }}">
+                        {{ w }} KG
+                    </button>
+                {% endfor %}
+            </div>
+
+            <!-- Quantity Selector -->
+<div class="quantity">
+    <span>QUANTITY:</span>
+    <div class="qty-controls">
+        <button class="qty-btn" id="decrease">-</button>
+        <input type="number" id="quantity" 
+               value="{{ product_quantity|default:1 }}" 
+               min="1">
+        <button class="qty-btn" id="increase">+</button>
+    </div>
+</div>
+
+
+            <!-- Buttons -->
+            <div class="buttons">
+                <button id="addToCart" class="add-cart" data-product-id="{{ product.id }}">ADD TO CART</button>
+                <button class="buy-now" data-product-id="{{ product.id }}">BUY NOW</button>
+            </div>
+
+            <!-- Nutrition -->
+            <div class="info-box">
+                <h3>Nutrition:</h3>
+                <p>{{ product.nutrition }}</p>
+            </div>
+
+            <!-- Ingredients -->
+            <div class="info-box">
+                <h3>Ingredients:</h3>
+                <p>{{ product.ingredients }}</p>
+            </div>
+
+            <!-- Allergies -->
+            <div class="info-box">
+                <h3>Allergies:</h3>
+                <p>{{ product.allergies }}</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Related Products -->
+    <div class="related fade-in">
+    <h2>YOU MAY ALSO LIKE</h2>
+    <div class="related-grid">
+        {% for p in related_products %}
+        <div class="related-card">
+            <div class="related-img">
+                <img src="{{ p.image_path }}" alt="{{ p.name }}">
+                <a href="{% url 'add_to_wishlist' p.id %}" class="wishlist-btn" title="Add to Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                </a>
+            </div>
+            <div class="related-info">
+                <h3>{{ p.name|upper }}</h3>
+                <p>FROM: ₹{{ p.price_per_kg }} <span>PER KG</span></p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+</section>
+
+<script src="{% static 'js/product_detail.js' %}"></script>
+{% endblock %}

@@ -1,0 +1,276 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home | Cherii{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">  
+{% endblock %}
+
+{% block content %}
+<section class="hero-carousel" aria-label="Featured banners">
+  <!-- SLIDE 1 -->
+  <article class="slide theme-1 pos-left active">
+    <img src="{% static 'images/carosel1.PNG' %}" alt="Chocolate cake with raspberries">
+    <div class="banner ribbon-angled">
+      <h2>Baked with Love, Served with Joy</h2>
+      <p>Freshly baked breads, cakes, and pastries made daily with the finest ingredients.</p>
+      <a class="btn-explore" href="#">EXPLORE NOW</a>
+    </div>
+  </article>
+
+  <!-- SLIDE 2 -->
+  <article class="slide theme-2 pos-left">
+    <img src="{% static 'images/carosel2.PNG' %}" alt="Stack of chocolate chip cookies">
+    <div class="banner ribbon-angled">
+      <h2>Crafting Artisan Bakes Since 2012</h2>
+      <p>Experience the rich tradition of baking with every bite.</p>
+      <a class="btn-explore" href="#">EXPLORE NOW</a>
+    </div>
+  </article>
+
+  <!-- SLIDE 3 -->
+  <article class="slide theme-3 pos-right">
+    <img src="{% static 'images/carosal3.PNG' %}" alt="Savory baked dish on plate">
+    <div class="banner ribbon-angled">
+      <h2>Your Neighborhood Bakery</h2>
+      <p>From oven to your table – fresh, warm, and delicious.</p>
+      <a class="btn-explore" href="#">EXPLORE NOW</a>
+    </div>
+  </article>
+
+  <!-- SLIDE 4 -->
+  <article class="slide theme-4 pos-left">
+    <img src="{% static 'images/carosal4.PNG' %}" alt="Cupcakes with berries">
+    <div class="banner ribbon-angled">
+      <h2>Fresh. Local. Handmade.</h2>
+      <p>We bake daily so you can enjoy real flavor, every time.</p>
+      <a class="btn-explore" href="#">EXPLORE NOW</a>
+    </div>
+  </article>
+</section>
+<!-- --------card section---- -->
+ <section class="why-choose-us">
+  <div class="wcu-container">
+    <h2 class="wcu-title">Why Choose Us</h2>
+
+    <div class="wcu-row" aria-label="Why Choose Us highlights">
+      <!-- CARD 1 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+           <img src="{% static 'images/card1.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Fresh, Handcrafted Daily</h3>
+        <p class="wcu-card-text">
+          Every morning, our bakers start early to bring you the freshest breads,
+          pastries, and cakes—made from scratch using real, wholesome ingredients.
+        </p>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+          <img src="{% static 'images/card2.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Locally Sourced Ingredients</h3>
+        <p class="wcu-card-text">
+          We partner with local farms and suppliers to ensure the highest quality
+          and support our community.
+        </p>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+          <img src="{% static 'images/card3.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Unique &amp; Custom Creations</h3>
+        <p class="wcu-card-text">
+          From classic croissants to custom birthday cakes, we bake with creativity
+          and care—tailored to your tastes and special occasions.
+        </p>
+      </article>
+
+      <!-- CARD 4 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+           <img src="{% static 'images/card4.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Warm, Welcoming Atmosphere</h3>
+        <p class="wcu-card-text">
+          We’re more than just a bakery—we’re your neighborhood spot for sweet treats,
+          good coffee, and friendly smiles.
+        </p>
+      </article>
+
+      <!-- CARD 5 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+           <img src="{% static 'images/card5.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Passion for Excellence</h3>
+        <p class="wcu-card-text">
+          Baking is our passion, and it shows in every detail — from the golden crust
+          to the last crumb.
+        </p>
+      </article>
+    </div>
+
+    <h3 class="wcu-subtitle">OFFERS &amp; DEALS</h3>
+  </div>
+</section>
+<div class="cakeframe">
+ <img src="{% static 'images/cakeframe.png' %}" alt="Cupcakes with berries">
+ </div>
+
+ <!-- -----FAQ section---- -->
+  <div style="background: #fdf6ef;margin-top: -30px;" >
+   <h2 style="font-size: 25px;
+   padding:20px;
+    color: #e28d55;
+    font-weight: bold;
+    letter-spacing: 1px;
+   
+    text-align: center; ">COMMON QUESTION FOR CUSTOMERS</h2></div>
+  <section class="faq-section">
+
+    <div class="faq-text">
+       
+        <ol>
+            <li>
+                <strong>What kind of content do you post on your blog?</strong>
+                <p>We share a variety of content including baking tips, behind-the-scenes stories from our bakery, seasonal updates, recipes, product highlights, and community events.</p>
+            </li>
+            <hr style="border-style: dashed; width:80%;margin: 20px auto; color:#ccc;">
+            <li>
+                <strong>How often do you update the blog?</strong>
+                <p>We aim to post new content at least once or twice a month. Check back regularly or subscribe to our newsletter for updates!</p>
+            </li>
+            <hr style="border-style: dashed; width:80%;margin: 20px auto; color:#ccc;">
+            <li>
+                <strong>Can I request a blog topic or recipe?</strong>
+                <p>Absolutely! We love hearing from our readers. If there's a recipe or topic you'd like us to cover, feel free to contact us or leave a comment on a blog post.</p>
+            </li>
+            <hr style="border-style: dashed; width:80%;margin: 20px auto; color:#ccc;">
+            <li>
+                <strong>Are the recipes you share easy to follow for beginners?</strong>
+                <p>Yes! We include clear instructions, tips, and sometimes even step-by-step photos to help bakers of all levels enjoy the process.</p>
+            </li>
+            <hr style="border-style: dashed; width:80%;margin: 20px auto; color:#ccc;">
+            <li>
+                <strong>Do you feature guest posts or collaborations?</strong>
+                <p>We're open to collaborating with local chefs, food</p>
+            </li>
+        </ol>
+    </div>
+
+    <div class="faq-image">
+        <img src="{% static 'images/macron.png' %}" alt="Cupcakes with berries">
+    </div>
+</section>
+<section class="flourish">
+    <img src="{% static 'images/divider.png' %}" alt="Ornamental Divider">
+</section>
+
+
+<!-- ----customer testimonial---- -->
+ <section class="customer-love-section">
+  <h2 class="customer-love-title">OUR CUSTOMERS LOVE</h2>
+
+  <div class="customer-love-carousel">
+    <button class="customer-love-arrow prev">&#10094;</button>
+    
+    <div class="customer-love-track">
+      <!-- Slide 1 -->
+      <div class="customer-love-card">
+        <img src="{% static 'images/cust1.PNG' %}" alt="Ornamental Divider" class="customer-love-avatar">
+        <p>"A hidden gem with real passion behind every bake."<br>
+        "You can taste the quality in every bite. It's clear they care deeply about their craft."<br>
+        — Daniel K., Chef & Culinary Enthusiast</p>
+      </div>
+      
+      <!-- Slide 2 -->
+      <div class="customer-love-card">
+        <img src="{% static 'images/cust2.PNG' %}" alt="Ornamental Divider" class="customer-love-avatar">
+        <p>"The kids love the cookies—and so do I!"<br>
+        "We stop by after school for their chocolate chip cookies. Soft, gooey, and always fresh."<br>
+        — Lena W., Mom of Two</p>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="customer-love-card">
+        <img src="{% static 'images/cust1.PNG' %}" alt="Ornamental Divider" class="customer-love-avatar">
+        <p>"A hidden gem with real passion behind every bake."<br>
+        "You can taste the quality in every bite. It's clear they care deeply about their craft."<br>
+        — Daniel K., Chef & Culinary Enthusiast</p>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="customer-love-card">
+        <img src="{% static 'images/cust2.PNG' %}" alt="Ornamental Divider" class="customer-love-avatar">
+        <p>"A hidden gem with real passion behind every bake."<br>
+        "You can taste the quality in every bite. It's clear they care deeply about their craft."<br>
+        — Daniel K., Chef & Culinary Enthusiast</p>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="customer-love-card">
+        <img src="{% static 'images/cust1.PNG' %}" alt="Ornamental Divider" class="customer-love-avatar">
+        <p>"A hidden gem with real passion behind every bake."<br>
+        "You can taste the quality in every bite. It's clear they care deeply about their craft."<br>
+        — Daniel K., Chef & Culinary Enthusiast</p>
+      </div>
+
+      <!-- Slide 6 -->
+      <div class="customer-love-card">
+        <img src="{% static 'images/cust2.PNG' %}" alt="Ornamental Divider" class="customer-love-avatar">
+       <p>"A hidden gem with real passion behind every bake."<br>
+        "You can taste the quality in every bite. It's clear they care deeply about their craft."<br>
+        — Daniel K., Chef & Culinary Enthusiast</p>
+      </div>
+    </div>
+
+    <button class="customer-love-arrow next">&#10095;</button>
+  </div>
+
+  <p class="customer-love-footer">
+    <strong>Direct visits chat item available </strong><span>➜ </span>
+  </p>
+</section>
+
+<!-- simple auto-rotate (unchanged) -->
+<script>
+(function () {
+  const slides = document.querySelectorAll('.hero-carousel .slide');
+  if (!slides.length) return;
+  let i = 0;
+  const show = n => slides.forEach((s, k) => s.classList.toggle('active', k === n));
+  show(0);
+  setInterval(() => { i = (i + 1) % slides.length; show(i); }, 5000); // 5s per slide
+})();
+// customer testimonial script
+document.addEventListener("DOMContentLoaded", function () {
+  const track = document.querySelector(".customer-love-track");
+  const cards = document.querySelectorAll(".customer-love-card");
+  const prev = document.querySelector(".customer-love-arrow.prev");
+  const next = document.querySelector(".customer-love-arrow.next");
+
+  let index = 0;
+  const totalSlides = Math.ceil(cards.length / 2); // 2 per slide
+
+  function updateSlide() {
+    track.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  next.addEventListener("click", () => {
+    index = (index + 1) % totalSlides;
+    updateSlide();
+  });
+
+  prev.addEventListener("click", () => {
+    index = (index - 1 + totalSlides) % totalSlides;
+    updateSlide();
+  });
+});
+
+</script>
+{% endblock %}

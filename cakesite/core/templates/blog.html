@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Blog |  Cherii{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/blog.css' %}">  
+{% endblock %}
+
+{% block content %}
+<section class="blog-hero">
+  <h1 class="blog-welcome">Welcome to Our Bakery Blog</h1>
+
+  <div class="blog-wrap" id="blogHero">
+    <!-- LEFT: image -->
+    <figure class="blog-art">
+      <img src="{% static 'images/bakery.png' %}" alt="Fresh artisan bread on board">
+    </figure>
+
+    <!-- RIGHT: text -->
+    <div class="blog-copy">
+      <h2 class="blog-headline">Fresh Bakes, Sweet Stories &amp; Artisan Inspiration</h2>
+      <p class="blog-text">
+        At Cherii Bakery, our passion for baking goes beyond the oven—it’s a story we love to share.
+        This blog is your go-to destination for everything sweet, savory, and lovingly handmade.
+        Whether you're a fellow baker, a food lover, or just someone who enjoys the warmth of freshly
+        baked bread, our blog is filled with something just for you.
+      </p>
+    </div>
+  </div>
+</section>
+<!-- -------------blog find section---------- -->
+<section class="blog-find">
+  <div class="blog-find-wrap">
+    <!-- LEFT: bullets -->
+    <div class="bf-left">
+      <h3 class="bf-lead">What You'll Find Here:</h3>
+
+      <div class="bf-item">
+        <h4>Behind-the-Scenes Stories</h4>
+        <p>Get a peek inside our kitchen, meet our talented bakers, and learn what goes into creating your favorite pastries, cakes, and loaves.</p>
+      </div>
+
+      <div class="bf-item">
+        <h4>Seasonal Specials &amp; New Arrivals</h4>
+        <p>Be the first to know about our latest menu additions, seasonal treats, and limited-edition goodies.</p>
+      </div>
+
+      <div class="bf-item">
+        <h4>Recipes &amp; Baking Tips</h4>
+        <p>Try your hand at some of our favorite recipes and get expert tips to help you bake like a pro at home.</p>
+      </div>
+
+      <div class="bf-item">
+        <h4>Customer Spotlights &amp; Events</h4>
+        <p>We love our community! Read about our amazing customers, featured events, and special moments shared in our bakery.</p>
+      </div>
+
+      <div class="bf-item">
+        <h4>Sustainability &amp; Ingredients</h4>
+        <p>Learn more about the ingredients we use, our sourcing practices, and how we’re working to bake better—for you and the planet.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT: image card -->
+    <figure class="bf-art">
+      <img src="{% static 'images/blogviolet.png' %}" alt="Blueberry mousse dessert with flowers">
+    </figure>
+  </div>
+
+  <!-- Bottom note -->
+  <p class="bf-note">
+    Whether you’re here for mouthwatering ideas or curious about what’s next in our oven,
+    our blog is a delicious stop on your journey. Stay connected with us, leave a comment, and
+    don’t forget to subscribe so you never miss a crumb!
+  </p>
+</section>
+
+<script>
+  // Optional: reveal when in view
+  (function(){
+    const el = document.getElementById('blogHero');
+    if(!el) return;
+    if(!('IntersectionObserver' in window)) return;
+    el.style.opacity = 0;
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          el.style.transition = "opacity .6s ease";
+          el.style.opacity = 1;
+          io.disconnect();
+        }
+      });
+    }, {threshold:.2});
+    io.observe(el);
+  })();
+</script>
+{% endblock %}

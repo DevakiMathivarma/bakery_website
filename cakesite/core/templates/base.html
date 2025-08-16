@@ -1,0 +1,197 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}Cherii • Bakery & Cakes{% endblock %}</title>
+
+  <!--league spartan Font  -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/base.css' %}">
+  <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <!-- Row 1 -->
+    <div class="nav-row">
+      <!-- Logo -->
+      <a class="brand" href="/">
+        <!-- <span class="brand-top">Cherii</span>
+        <span class="brand-sub">Bakery &amp; cakes</span> -->
+         <img src="{% static 'images/logo.PNG' %}" alt="Chocolate cake with raspberries">
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="main-nav" aria-label="Primary">
+        <a href="{% url 'home' %}">HOME</a>
+        <a href="{% url 'about' %}">ABOUT US</a>
+        <a href="{% url 'products' %}">OUR PRODUCTS</a>
+        <a href="{% url 'blog' %}">BLOG</a>
+        <a href="{% url 'contact' %}">CONTACT US</a>
+      </nav>
+
+      <!-- Right area: icons + login -->
+      <div class="right-controls">
+        <button class="icon-btn" aria-label="Wishlist" title="Wishlist">
+          <!-- heart -->
+         <i class="fa-solid fa-heart"></i>
+        </button>
+        <button class="icon-btn" aria-label="Notifications" title="Notifications">
+          <!-- bell -->
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm6-6V11a6 6 0 1 0-12 0v5l-2 2v1h18v-1l-2-2z" fill="currentColor"/></svg>
+        </button>
+       
+          <a href="{% url 'cart' %}" class="icon-btn" aria-label="Cart" title="Cart">
+          <!-- bag -->
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 7V6a5 5 0 0 1 10 0v1h3v14H4V7h3zm2 0h6V6a3 3 0 1 0-6 0v1z" fill="currentColor"/></svg>
+           <span id="cartCount">{{ cart_count }}</span></a>
+        
+
+       
+
+        <!-- Mobile burger -->
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Row 2: Search -->
+    <div class="search-row">
+      <form class="search-form" role="search" action="#" method="get">
+        <span class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79L20 21.5 21.5 20 15.5 14zM9.5 14C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="currentColor"/></svg>
+        </span>
+        <input type="search" name="q" placeholder="SEARCH HERE" aria-label="Search"/>
+      </form>
+     <a class="login-btn" href="{% url 'login' %}">LOGIN</a>   <!-- ✅ goes to login page -->
+
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  {% block content %}{% endblock %}
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-bg"></div>
+  <div class="footer-wrap">
+    <!-- Brand -->
+    <div class="footer-col brand-col">
+      <a href="{% url 'home' %}" class="footer-brand" aria-label="Cherii home">
+        <span class="footer-brand-top">Cherii</span>
+        <span class="footer-brand-sub">Bakery &amp; cakes</span>
+      </a>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul class="footer-links">
+        <li><a href="#">Track Your Order</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Refund &amp; Cancellation Policy</a></li>
+        <li><a href="#">Terms &amp; Conditions</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Shop -->
+    <div class="footer-col">
+      <h3>Shop</h3>
+      <ul class="footer-links">
+        <li><a href="#">Cookies</a></li>
+        <li><a href="#">Muesli</a></li>
+        <li><a href="#">Granola Bars</a></li>
+        <li><a href="#">Seed Mixes</a></li>
+        <li><a href="#">Gift Boxes</a></li>
+        <li><a href="#">Super Savers</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col contact-col">
+      <h3>Contact</h3>
+      <ul class="contact-list">
+        <li>
+          <span class="ico" aria-hidden="true">
+            <!-- location -->
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z" fill="currentColor"/></svg>
+          </span>
+          <address>No.45, anna salai, T. nagar,<br>chennai - 600 017</address>
+        </li>
+        <li>
+          <span class="ico" aria-hidden="true">
+            <!-- mail -->
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z" fill="currentColor"/></svg>
+          </span>
+          <a href="mailto:info@cherii.com">info@cherii.com</a>
+        </li>
+        <li>
+          <span class="ico" aria-hidden="true">
+            <!-- phone -->
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6.6 10.8a15.3 15.3 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1.04-.24 11.5 11.5 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 8a1 1 0 0 1 1-1h3.4a1 1 0 0 1 1 1 11.5 11.5 0 0 0 .6 3.6 1 1 0 0 1-.24 1.04L6.6 10.8z" fill="currentColor"/></svg>
+          </span>
+          <a href="tel:+1234567890">+123 456 7890</a>
+        </li>
+      </ul>
+
+      <div class="follow">
+        <span>Follow us</span>
+        <div class="social">
+          <a href="https://www.instagram.com"
+     target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5A4.5 4.5 0 1 0 16.5 13 4.5 4.5 0 0 0 12 8.5zm6.5-2a1 1 0 1 0 1 1 1 1 0 0 0-1-1z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.linkedin.com"
+     target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V23h-4zM8 8h3.8v2.05h.05A4.17 4.17 0 0 1 16.6 8c4.3 0 5.1 2.83 5.1 6.51V23h-4v-6.5c0-1.55 0-3.55-2.17-3.55s-2.5 1.7-2.5 3.44V23H8z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.facebook.com"
+     target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 3h3V0h-3a5 5 0 0 0-5 5v3H7v4h3v12h4V12h3.1L18 8h-4V5a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.youtube.com"
+     target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-btn">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.6 3.5 12 3.5 12 3.5s-7.6 0-9.4.6A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.8.6 9.4.6 9.4.6s7.6 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.8 15.5V8.5L15.8 12z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile toggle
+  const burger = document.getElementById('burger');
+  const nav = document.querySelector('.main-nav');
+  burger?.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // Header subtle shadow on scroll
+  const header = document.querySelector('.site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 4);
+  });
+   (function(){
+    const footer = document.querySelector('.site-footer');
+    if(!('IntersectionObserver' in window) || !footer) return;
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ footer.classList.add('in'); io.disconnect(); }
+      });
+    }, { threshold: .15 });
+    io.observe(footer);
+  })();
+</script>
+</body>
+</html>

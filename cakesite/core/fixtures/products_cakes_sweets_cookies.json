@@ -1,0 +1,614 @@
+[
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Chocolate Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Chocolate Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Vanilla Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Vanilla Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake2.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Red Velvet Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Red Velvet Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake3.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Black Forest Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Black Forest Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake4.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Pineapple Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Pineapple Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake5.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Strawberry Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Strawberry Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake6.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Blueberry Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Blueberry Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake7.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mango Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Mango Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake8.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Butterscotch Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Butterscotch Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake9.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Coffee Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Coffee Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake10.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Oreo Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Oreo Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake11.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Mixed Fruit Cake",
+      "category": "Cakes",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Mixed Fruit Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/cake12.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Gulab Jamun",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Gulab Jamun is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Rasgulla",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Rasgulla is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s2.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Kaju Katli",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Kaju Katli is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s3.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Motichoor Ladoo",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Motichoor Ladoo is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s4.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Soan Papdi",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Soan Papdi is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s5.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Peda",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Peda is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s6.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Barfi",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Barfi is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s7.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Jalebi",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Jalebi is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s8.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Cham Cham",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Cham Cham is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s9.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Balushahi",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Balushahi is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s10.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Imarti",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Imarti is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s11.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Milk Cake",
+      "category": "Sweets",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Milk Cake is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/s12.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Chocolate Chip Cookies",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Chocolate Chip Cookies is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c1.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Oatmeal Cookies",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Oatmeal Cookies is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c2.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Butter Cookies",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Butter Cookies is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c3.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Shortbread Biscuits",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Shortbread Biscuits is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c4.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Digestive Biscuits",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Digestive Biscuits is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c5.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Sugar Cookies",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Sugar Cookies is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c6.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Peanut Butter Cookies",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Peanut Butter Cookies is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c7.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Bourbon Biscuits",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Bourbon Biscuits is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c8.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Gingerbread Cookies",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Gingerbread Cookies is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c9.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Almond Cookies",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Almond Cookies is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c10.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Cashew Biscuits",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Cashew Biscuits is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c11.PNG"
+    }
+  },
+  {
+    "model": "core.product",
+    "fields": {
+      "name": "Coconut Macaroons",
+      "category": "Cookies and Biscuits",
+      "price_per_kg": "600.00",
+      "original_price_per_kg": "750.00",
+      "description": "Coconut Macaroons is a delicious treat perfect for any occasion. Crafted with care and premium ingredients, offering a rich flavor and delightful texture.",
+      "nutrition": "High in energy, moderate fat, contains essential vitamins and minerals.",
+      "ingredients": "Flour, sugar, butter, milk, eggs, baking powder, flavoring.",
+      "allergies": "Contains gluten, dairy, and eggs. May contain traces of nuts.",
+      "weight_kg": "1.00",
+      "quantity_in_stock": 20,
+      "is_wishlisted": false,
+      "image_path": "/static/images/c12.PNG"
+    }
+  }
+]

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Login • Cherii{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/login.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="auth-wrap">
+
+  <!-- tab header -->
+  <div class="tabbar">
+    <a href="{% url 'login' %}" class="tab active"><i><img src="{% static 'images/login1.PNG' %}" alt="Chocolate cake slice"></i> Login</a>
+    <a href="{% url 'register' %}" class="tab right"><i class="fa-solid fa-user"></i> Register</a>
+  </div>
+
+  <div class="grid">
+    <!-- LEFT: form -->
+    <form method="post" class="auth-form">
+      {% csrf_token %}
+
+      {% if form.non_field_errors %}
+        <div class="errorlist" style="margin-bottom:10px;">
+          {{ form.non_field_errors }}
+        </div>
+      {% endif %}
+
+      <label for="{{ form.username.id_for_label }}">E-Mail</label>
+      {{ form.username }}
+      {% if form.username.errors %}
+        <div class="errorlist">{{ form.username.errors }}</div>
+      {% endif %}
+
+      <label for="{{ form.password.id_for_label }}">Password</label>
+      {{ form.password }}
+      {% if form.password.errors %}
+        <div class="errorlist">{{ form.password.errors }}</div>
+      {% endif %}
+
+      <button type="submit" class="auth-cta">Login</button>
+
+      <p class="aux-link">
+        <a href="#" class="link-orange">Lost Your Password</a>
+      </p>
+
+      <p class="aux-small">
+        Don’t Have An Account?
+        <a href="{% url 'register' %}" class="link-orange strong">Register</a>
+      </p>
+    </form>
+
+    <!-- RIGHT: tilted image card -->
+    <div class="cake-card" style="transform:rotate(8deg)">
+      <div class="inner" style="transform:rotate(-8deg)">
+        <img src="{% static 'images/login.PNG' %}" alt="Chocolate cake slice">
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

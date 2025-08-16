@@ -1,0 +1,505 @@
+
+body{
+     font-family: "League Spartan", sans-serif;
+}
+.hero-carousel {
+  position: relative;
+  max-width: 1200px;
+  margin: 18px auto 28px;
+  height: 480px;
+}
+.hero-carousel .slide {
+  position: absolute; inset: 0;
+ 
+  border-radius: 6px;
+  overflow: hidden;
+  opacity: 0; visibility: hidden;
+  transition: opacity .7s ease;
+}
+.hero-carousel .slide.active { opacity: 1; visibility: visible; }
+.hero-carousel .slide img {
+  width: 100%; height: 100%;
+  object-fit: cover; display: block;
+}
+
+/* Tinted diagonal overlay */
+.hero-carousel .slide::before {
+  content:"";
+  position: absolute; inset: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: .45;
+  clip-path: polygon(0 0, 55% 0, 40% 55%, 0 70%);
+}
+.hero-carousel .slide.pos-right::before {
+  clip-path: polygon(45% 0, 100% 0, 100% 70%, 60% 55%);
+}
+
+/* Theme tints per slide */
+.slide.theme-1::before { background: #a7d6e0; }
+/* .slide.theme-2::before { background: #3f6a45; } */
+.slide.theme-3::before { background: #f1e1d8; }
+.slide.theme-4::before { background: #ffb4cc; }
+
+/* Content banner (base) */
+.hero-carousel .banner {
+  position: absolute;
+  width: 40%;
+  min-height: 180px;
+  padding: 6px 26px 24px;
+  color: #1b1b1b;
+  box-shadow: 0 10px 24px rgba(0,0,0,.18);
+}
+.slide.pos-left .banner { left: 28px; top: -2px; }
+.slide.pos-right .banner { right: 28px; top: 48px; }
+
+/* Theme background colors */
+.slide.theme-1 .banner { background: #cfe9ef; }
+.slide.theme-2 .banner { background: #3f6a45; color: #fff; }
+.slide.theme-3 .banner { background: #f7ede6; }
+.slide.theme-4 .banner { background: #ffc6dc; }
+
+/* Sharp triangle tails — simple CSS */
+.hero-carousel .banner::before,
+.hero-carousel .banner::after {
+  content:"";
+  position: absolute;
+  bottom: 20px;
+  width: 0px;
+  height: 0px;
+  border-style: solid;
+}
+.slide.pos-left .banner::after {
+  left: -10px;
+  bottom: -410px;
+  border-width: 190px 260px 240px 240px;
+  transform: rotateX(20deg);
+}
+.slide.pos-right .banner::after {
+  right: 40px;
+  border-width: 30px 0 0 40px;
+}
+
+/* Theme matching for triangles */
+.slide.theme-1 .banner::after { border-color: #cfe9ef transparent transparent transparent; }
+.slide.theme-2 .banner::after { border-color: #3f6a45 transparent transparent transparent; }
+.slide.theme-3 .banner::after { border-color: #f7ede6 transparent transparent transparent; }
+.slide.theme-4 .banner::after { border-color: #ffc6dc transparent transparent transparent; }
+
+/* Headings & copy */
+.hero-carousel .banner h2 {
+  margin: 0 0 10px;
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: .3px;
+}
+.slide.theme-4 .banner h2 { color: #d71c4d; }
+.hero-carousel .banner p {
+  margin: 0 0 18px;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+  opacity: .95;
+}
+
+/* Explore button */
+.btn-explore {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 14.5px;
+  letter-spacing: .4px;
+  padding: 12px 20px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #ffd94e, #f2c82d);
+  color: #1b1b1b;
+  box-shadow: 0 2px 0 rgba(0,0,0,.15) inset, 0 4px 10px rgba(0,0,0,.18);
+  transition: transform .15s ease, box-shadow .2s ease;
+}
+.btn-explore:hover { transform: translateY(-1px) }
+.btn-explore:active { transform: translateY(0); box-shadow: 0 1px 0 rgba(0,0,0,.22) inset }
+
+
+/* -----card section---- */
+.why-choose-us{
+  background: #FFF3E6;
+  padding: 44px 20px 28px;
+  font-family: "Poppins", sans-serif;
+  color: #3B2F2F;
+}
+
+.wcu-container{
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.wcu-title{
+  text-align: center;
+  color: #E49A66;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 18px;
+  letter-spacing: .4px;
+}
+
+.wcu-row{
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 16px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  padding: 6px 4px 10px;
+}
+
+.wcu-row::-webkit-scrollbar{
+  height: 8px;
+}
+.wcu-row::-webkit-scrollbar-thumb{
+  /* background: #e5d8cf;
+  border-radius: 10px; */
+}
+
+.wcu-card{
+  background: #FFFFFF;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+  padding: 18px 16px 20px;
+  min-width: 208px;
+  max-width: 208px;
+  border: 1px solid #EFE7E0;
+  position: relative;
+  transition: transform .35s ease, box-shadow .35s ease;
+  animation: wcu-fadeUp .7s cubic-bezier(.2,.7,.2,1) both;
+}
+
+.wcu-card:nth-child(1){ animation-delay: .02s; }
+.wcu-card:nth-child(2){ animation-delay: .10s; }
+.wcu-card:nth-child(3){ animation-delay: .18s; }
+.wcu-card:nth-child(4){ animation-delay: .26s; }
+.wcu-card:nth-child(5){ animation-delay: .34s; }
+
+.wcu-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 10px 28px rgba(0,0,0,.10);
+}
+
+.wcu-card::after{
+  content:"";
+  position:absolute;
+  top:14%;
+  right:-8px;
+  width:1px;
+  height:72%;
+  background: #EFE7E0;
+}
+.wcu-card:last-child::after{ display:none; }
+
+.wcu-icon{
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  /* background: #FCE4D6; */
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+  position: relative;
+  text-align: center;
+  /* box-shadow: inset 0 0 0 2px rgba(228,154,102,.18); */
+}
+.wcu-icon{
+    margin: auto;
+}
+.wcu-icon img,
+.wcu-icon svg{
+  width: 50px;
+  height: 45px;
+  animation: wcu-float 3.4s ease-in-out infinite;
+  text-align: center;
+}
+
+/* .wcu-icon svg circle{
+  fill: none;
+  stroke: rgba(228,154,102,.5);
+  stroke-width: 2.2;
+}
+.wcu-icon svg path{
+  fill: #E49A66;
+} */
+
+.wcu-card:hover .wcu-icon::before{
+  content:"";
+  position:absolute;
+  inset:-6px;
+  border-radius: 50%;
+  /* border: 2px solid rgba(228,154,102,.25); */
+  animation: wcu-pulse .9s ease-out;
+}
+
+.wcu-card-title{
+  color: #E49A66;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 6px 0 8px;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.wcu-card-text{
+  color:black;
+  font-size: 16px;
+  line-height: 1.55;
+  margin: 0;
+  text-align: center;
+}
+
+.wcu-subtitle{
+  text-align: center;
+  margin: 18px 0 2px;
+  color: #e58239;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+@keyframes wcu-float{
+  0%,100%{ transform: translateY(0) }
+  50%{ transform: translateY(-6px) }
+}
+
+@keyframes wcu-pulse{
+  0%{ transform: scale(.85); opacity: 0 }
+  60%{ opacity: .9 }
+  100%{ transform: scale(1.15); opacity: 0 }
+}
+
+@keyframes wcu-fadeUp{
+  from{ opacity: 0; transform: translateY(14px) }
+  to{ opacity: 1; transform: translateY(0) }
+}
+
+.wcu-card:hover .wcu-icon{
+  transition: transform .35s ease;
+  transform: rotate(-2.5deg);
+}
+
+/* -----cakeframe img ------*/
+.cakeframe{
+    width:1213px;
+
+}
+.cakeframe img{
+    width:100%;
+}
+
+/* ----faq style0----- */
+.faq-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin-top: -30px;
+    padding: 50px;
+    background: #fdf6ef;
+    border-radius: 8px;
+    
+}
+
+.faq-text {
+    flex: 1;
+    margin-right: 30px;
+}
+
+.faq-text h2 {
+    
+}
+
+.faq-text ol {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.faq-text li {
+    margin-bottom: 15px;
+}
+
+.faq-text strong {
+    display: block;
+    font-size: 21px;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.faq-text p {
+    font-size: 18px;
+    color: black;
+    margin: 0;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+/* Image */
+.faq-image {
+    flex-shrink: 0;
+   
+    width: 370px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.faq-image img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* Hover animations */
+.faq-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.faq-image:hover img {
+    transform: scale(1.1);
+}
+.flourish {
+    text-align: center;
+    padding: 15px 0;
+      background: #fdf6ef;
+}
+
+.flourish img {
+    max-width: 100%;
+    height: auto;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* -----customer testimonial ----- */
+.customer-love-section {
+  text-align: center;
+  background: #fef6ee;
+  padding: 40px 20px;
+   font-family: "League Spartan", sans-serif;
+}
+
+.customer-love-title {
+  color: #d17d2c;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.customer-love-carousel {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.customer-love-track {
+  display: flex;
+  justify-content: space-between;
+  transition: transform 0.5s ease-in-out;
+  gap:50px;
+}
+
+.customer-love-card {
+  flex: 0 0 45%; /* Two cards per view */
+  box-sizing: border-box;
+  padding: 40px;
+  background: #fff;
+  margin: 0 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.customer-love-card p {
+  font-size: 19px;
+  line-height: 1.5;
+  color: #000;
+}
+
+.customer-love-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+  object-fit: cover;
+}
+
+.customer-love-arrow {
+  position: absolute;
+  border: 10px solid black;
+  top: 40%;
+  background: none;
+  border: none;
+  font-size: 32px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.customer-love-arrow.prev { left: 30px; }
+.customer-love-arrow.next { right: 30px; }
+
+.customer-love-footer {
+  margin-top: 20px;
+ 
+}
+.customer-love-footer strong{
+font-size: 30px;
+margin-bottom: 30px;
+display: inline-block;
+margin-top: 30px;
+font-weight: 600;
+}
+
+.customer-love-footer span {
+  color: #000;
+  font-weight: bold;
+}
+
+/* Hover Zoom Animation */
+.customer-love-card:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .faq-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .faq-text {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .faq-image {
+        width: 100%;
+    }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-carousel { height: 420px; }
+  .hero-carousel .banner { width: 58%; top: 36px; }
+}
+@media (max-width: 640px) {
+  .hero-carousel { height: 380px; }
+  .hero-carousel .banner {
+    width: 84%;
+    left: 16px !important;
+    right: 16px !important;
+  }
+  .hero-carousel .banner h2 { font-size: 22px }
+  .hero-carousel .banner p { font-size: 14px }
+}

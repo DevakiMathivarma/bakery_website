@@ -1,0 +1,214 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About Us | Cherii{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">  
+{% endblock %}
+
+  
+
+{% block content %}
+<section class="about-section">
+  <h2 class="about-title">ABOUT US</h2>
+
+  <div class="about-wrap reveal" id="aboutBlock">
+    <!-- Left text -->
+    <div class="about-copy">
+      <h3>Baking From the Heart Since 2012</h3>
+
+      <p>
+        At Cherii Bakery, every loaf, pastry, and cake tells a story. What started as a
+        small kitchen passion has blossomed into a community favorite. We believe in using
+        time-honored recipes, fresh local ingredients, and a generous sprinkle of love in
+        every bite.
+      </p>
+
+      <p>
+        Our mission is to bring joy through handcrafted baked goods made daily with care
+        and dedication. Whether it’s your morning bread or a special occasion cake, we
+        treat each creation as if it’s for family.
+      </p>
+
+      <p>
+        We’re proud to serve our neighborhood, support local farmers, and bake a little
+        happiness into every day.
+      </p>
+    </div>
+
+    <!-- Right image -->
+    <div class="about-art">
+      <figure>
+        <img src="{% static 'images/aboutbake.png' %}" alt="Bake it till you make it poster">
+      </figure>
+    </div>
+  </div>
+</section>
+<!-- ----strory section---- -->
+ <section class="story-section">
+  <div class="story-wrap">
+    <!-- LEFT: Image card -->
+    <figure class="story-art">
+      <img src="{% static 'images/story.png' %}" alt="The secret ingredient is always love">
+    </figure>
+
+    <!-- RIGHT: Title + text -->
+    <div class="story-copy">
+      <h2 class="story-title">OUR STORY</h2>
+      <p class="story-text">
+        Cherii Bakery began as a home kitchen dream and quickly became a beloved neighborhood treasure.
+        Founded on the values of quality, community, and homemade charm, we bake everything fresh each day
+        using family recipes and locally sourced ingredients.
+      </p>
+    </div>
+  </div>
+</section>
+<!-- --------------card section--------- -->
+  <section class="why-choose-us">
+  <div class="wcu-container">
+    <h2 class="wcu-title">What We Believe In</h2>
+
+    <div class="wcu-row" aria-label="Why Choose Us highlights">
+      <!-- CARD 1 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+           <img src="{% static 'images/card1.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Fresh, Handcrafted Daily</h3>
+        <p class="wcu-card-text">
+          Every morning, our bakers start early to bring you the freshest breads,
+          pastries, and cakes—made from scratch using real, wholesome ingredients.
+        </p>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+          <img src="{% static 'images/card2.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Locally Sourced Ingredients</h3>
+        <p class="wcu-card-text">
+          We partner with local farms and suppliers to ensure the highest quality
+          and support our community.
+        </p>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+          <img src="{% static 'images/card3.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Unique &amp; Custom Creations</h3>
+        <p class="wcu-card-text">
+          From classic croissants to custom birthday cakes, we bake with creativity
+          and care—tailored to your tastes and special occasions.
+        </p>
+      </article>
+
+      <!-- CARD 4 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+           <img src="{% static 'images/card4.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Warm, Welcoming Atmosphere</h3>
+        <p class="wcu-card-text">
+          We’re more than just a bakery—we’re your neighborhood spot for sweet treats,
+          good coffee, and friendly smiles.
+        </p>
+      </article>
+
+      <!-- CARD 5 -->
+      <article class="wcu-card">
+        <div class="wcu-icon">
+           <img src="{% static 'images/card5.PNG' %}" alt="Cupcakes with berries">
+        </div>
+        <h3 class="wcu-card-title">Passion for Excellence</h3>
+        <p class="wcu-card-text">
+          Baking is our passion, and it shows in every detail — from the golden crust
+          to the last crumb.
+        </p>
+      </article>
+    </div>
+
+   
+  </div>
+</section>
+<!-- -----------team ------------ -->
+<section class="team-intro">
+  <div class="team-pill">
+    <h2 class="team-title">MEET THE BAKERY</h2>
+    <p class="team-text">
+      Our team is made up of passionate bakers who bring skill, creativity, and care to every product.
+      From our Head Baker to our pastry chefs, everyone shares a commitment to quality and customer happiness.
+    </p>
+  </div>
+</section>
+
+<!-- ------------visit section--------- -->
+ {% load static %}
+
+<section class="visit-section">
+  <h2 class="visit-title">COME VISIT US</h2>
+
+  <div class="visit-wrap reveal" id="visitBlock">
+    <!-- LEFT: copy -->
+    <div class="visit-copy">
+      <p class="visit-line">
+        We’re severing smiles across Tamil Nadu with many franchise location!
+      </p>
+
+      <p class="visit-line">
+        Drop by your nearest branch and enjoy our fresh, handcrafted treats.
+      </p>
+
+      <h3 class="visit-subhead">Head office:</h3>
+
+      <address class="visit-address">
+        Cherii bakery,<br>
+        No.45, Anna Salai, T.Nager,<br>
+        chennai-600 017,<br>
+        Tamil Nadu, India
+      </address>
+    </div>
+
+    <!-- RIGHT: image card -->
+    <figure class="visit-card">
+      <img src="{% static 'images/visit.png' %}"
+           alt="Baking ingredients word art">
+    </figure>
+  </div>
+</section>
+
+<script>
+  // Reveal on scroll (simple, no library)
+  (function(){
+    const el = document.getElementById('aboutBlock');
+    if(!el) return;
+
+    if(!('IntersectionObserver' in window)){
+      el.classList.add('show'); // fallback
+      return;
+    }
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          el.classList.add('show');
+          io.disconnect();
+        }
+      });
+    }, { threshold: .2 });
+    io.observe(el);
+  })();
+//   visit section script
+(function(){
+    const el = document.getElementById('visitBlock');
+    if(!el) return;
+    if(!('IntersectionObserver' in window)){ el.classList.add('in'); return; }
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ el.classList.add('in'); io.disconnect(); } });
+    }, { threshold:.2 });
+    io.observe(el);
+  })();
+</script>
+{% endblock %}
