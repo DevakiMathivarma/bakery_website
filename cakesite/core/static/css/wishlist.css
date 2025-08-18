@@ -40,7 +40,7 @@ body {
 
 .wishlist-grid {
     display: flex;
-    flex-wrap: wrap;
+ flex-wrap: wrap;
     gap: 20px;
 }
 

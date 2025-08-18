@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{% block title %}Cherii • Bakery & Cakes{% endblock %}</title>
-
+<link rel="icon" type="image/png" href="{% static 'images/logo.PNG' %}">
   <!--league spartan Font  -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,7 +39,7 @@
 
       <!-- Right area: icons + login -->
       <div class="right-controls">
-        <button class="icon-btn" aria-label="Wishlist" title="Wishlist">
+        <button class="icon-btn wishlist" aria-label="Wishlist" title="Wishlist">
           <!-- heart -->
          <i class="fa-solid fa-heart"></i>
         </button>
@@ -48,7 +48,7 @@
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm6-6V11a6 6 0 1 0-12 0v5l-2 2v1h18v-1l-2-2z" fill="currentColor"/></svg>
         </button>
        
-          <a href="{% url 'cart' %}" class="icon-btn" aria-label="Cart" title="Cart">
+          <a href="{% url 'cart' %}" class="icon-btn cart" aria-label="Cart" title="Cart">
           <!-- bag -->
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 7V6a5 5 0 0 1 10 0v1h3v14H4V7h3zm2 0h6V6a3 3 0 1 0-6 0v1z" fill="currentColor"/></svg>
            <span id="cartCount">{{ cart_count }}</span></a>
@@ -192,6 +192,13 @@
     }, { threshold: .15 });
     io.observe(footer);
   })();
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".wishlist").forEach(btn => {
+    btn.addEventListener("click", () => {
+      window.location.href = "{% url 'wishlist' %}";
+    });
+  });
+});
 </script>
 </body>
 </html>

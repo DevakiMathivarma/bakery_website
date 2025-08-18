@@ -348,7 +348,7 @@
 
   // Pay & Order Now -> alert then redirect to orders page
   $("#payBtn").addEventListener("click", () => {
-    alert("Payment successful! Redirecting to your orders page...");
+    alert("Payment successful!");
     // Use your Django URL name for orders:
     window.location.href = "{% url 'order_complete' %}";
     // If you don't have a named URL yet, fallback to a static path:

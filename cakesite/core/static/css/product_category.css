@@ -8,11 +8,11 @@
     margin-bottom: 1rem;
 }
 .grid {
-    width:90%;
+    width:80%;
     margin:auto;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(290px, 0.8fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 0.8fr));
+    gap: 2.5rem;
 }
 .product-card {
     border-radius: 8px;
@@ -63,4 +63,9 @@
 .wishlist-btn:hover {
     background-color: #fceaea;
     transform: scale(1.05);
+}
+@media (min-width: 320px) and (max-width: 374px) {
+    .grid{
+         grid-template-columns: repeat(auto-fill, minmax(260px, 0.8fr));
+    }
 }

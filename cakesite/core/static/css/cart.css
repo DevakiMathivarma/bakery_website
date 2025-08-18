@@ -65,6 +65,7 @@
     border: none;
     cursor: pointer;
     border-radius: 8px;
+    text-decoration: none;
 }
 /* === Quantity control (scoped; no logic changes) === */
 .quantity { margin-top: 8px; }
@@ -122,6 +123,42 @@
   box-shadow: 0 0 0 3px rgba(255,204,0,.35);  /* accessible focus ring */
 }
 
+@media (min-width: 320px) and (max-width: 374px) {
+    .cart-container{
+        flex-wrap: wrap;
+    }
+    .cart-items{
+        width:290px;
+        margin-left: -10px;
+    }
+}
+@media (min-width: 374px) and (max-width: 424px) {
+    .cart-container{
+        flex-wrap: wrap;
+    }
+    .cart-items{
+     
+        margin-left: -10px;
+    }
+}
+@media (min-width: 424px) and (max-width: 599px) {
+    .cart-container{
+        flex-direction: column;
+    }
+    .cart-items{
+     
+        margin-left: -10px;
+    }
+}
+@media (min-width: 599px) and (max-width: 767px) {
+    .cart-container{
+        flex-wrap: wrap;
+    }
+    .cart-items{
+     
+        margin-left: -10px;
+    }
+}
 /* small screens */
 @media (max-width: 520px){
   .quantity .qty-btn  { width: 38px; height: 36px; }

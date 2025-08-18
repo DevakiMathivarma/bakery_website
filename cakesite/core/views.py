@@ -10,10 +10,42 @@ def about(request):
     return render(request, 'about.html')
 def blog(request):
     return render(request, "blog.html")
+# def product_list(request):
+#     # Get distinct categories and counts
+#     categories = Product.objects.values('category').distinct()
+#     return render(request, 'products.html', {'categories': categories})
+from django.db.models import Count
+from django.shortcuts import render
+from .models import Product
+
 def product_list(request):
-    # Get distinct categories and counts
-    categories = Product.objects.values('category').distinct()
-    return render(request, 'products.html', {'categories': categories})
+    categories = (
+        Product.objects.values("category")
+        .annotate(product_count=Count("id"))   # Count products per category
+        .order_by("category")
+    )
+
+    # Map category → exact image file (inside /static/images/)
+    category_images = {
+        "Cakes": "cake1.PNG",
+        "Pastries": "p1.PNG",
+        "Gift Box": "g1.PNG",
+        "Sweets": "s1.PNG",
+        "Cookies and Biscuits": "c1.PNG",
+        "Muffins & Fruit Cake": "f1.PNG",
+        "Rusk": "k1.PNG",
+        "Chocolates": "m1.PNG",
+        "Chips": "n1.PNG",
+        "Cream Roll": "r1.PNG",
+        "Breads": "b1.PNG",
+        "Sevories": "v1.PNG",
+    }
+
+    for cat in categories:
+        cat["image"] = category_images.get(cat["category"], "default.PNG")
+
+    return render(request, "products.html", {"categories": categories})
+
 
 def product_category(request, category):
     # Get products in a specific category
@@ -441,6 +473,13 @@ def payment_view(request):
     }
     return render(request, "payment.html", ctx)
 def order_complete(request):
+        # Clear the user's cart from DB
+    try:
+        cart = Cart.objects.get(user=request.user)
+        cart.items = []   # empty items list
+        cart.save()
+    except Cart.DoesNotExist:
+        pass  # no cart found, nothing to clear
     # Example: In real code, you'd get the order ID from the DB or session
     context = {
         'order_id': 'OCD1232'

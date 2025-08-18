@@ -12,14 +12,14 @@
     <h2>OUR PRODUCTS</h2>
     <div class="grid">
         {% for cat in categories %}
-        <a href="{% url 'product_category' cat.category %}" class="category-card">
-            <img src="{% static 'images/'|add:cat.category|lower|add:'.jpg' %}" alt="{{ cat.category }}">
-            <div class="overlay">
-                <h3>{{ cat.category|upper }}</h3>
-                <p>{{ cat.category|length }} TYPES</p>
-            </div>
-        </a>
-        {% endfor %}
+<a href="{% url 'product_category' cat.category %}" class="category-card">
+    <img src="{% static 'images/' %}{{ cat.image }}" alt="{{ cat.category }}">
+    <div class="overlay">
+        <h3>{{ cat.category|upper }}</h3>
+        <p>{{ cat.product_count }} TYPES</p>
+    </div>
+</a>
+{% endfor %}
     </div>
 </section>
 {% endblock %}

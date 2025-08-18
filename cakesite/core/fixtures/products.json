@@ -47,7 +47,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 17,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p3.PNG"
     }
   },
   {
@@ -64,7 +64,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 19,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNGg"
+      "image_path": "/static/images/p4.PNG"
     }
   },
   {
@@ -81,7 +81,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p5.PNG"
     }
   },
   {
@@ -98,7 +98,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 18,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p6.PNG"
     }
   },
   {
@@ -115,7 +115,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 10,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p7.PNG"
     }
   },
   {
@@ -132,7 +132,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 11,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p8.PNG"
     }
   },
   {
@@ -149,7 +149,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 16,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p9.PNG"
     }
   },
   {
@@ -166,7 +166,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 10,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p10.PNG"
     }
   },
   {
@@ -183,7 +183,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 13,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p11.PNG"
     }
   },
   {
@@ -200,7 +200,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/p1.PNG"
+      "image_path": "/static/images/p12.PNG"
     }
   },
   {
@@ -234,7 +234,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 7,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/premium_dry_fruits_gift_box.jpg"
+      "image_path": "/static/images/g2.PNG"
     }
   },
   {
@@ -251,7 +251,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 8,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/luxury_truffle_gift_box.jpg"
+      "image_path": "/static/images/g3.PNG"
     }
   },
   {
@@ -268,7 +268,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 19,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/mixed_cookies_gift_box.jpg"
+      "image_path": "/static/images/g4.PNG"
     }
   },
   {
@@ -285,7 +285,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/festive_sweets_gift_box.jpg"
+      "image_path": "/static/images/g5.PNG"
     }
   },
   {
@@ -302,7 +302,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 5,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/gourmet_biscuit_gift_box.jpg"
+      "image_path": "/static/images/g6.PNG"
     }
   },
   {
@@ -319,7 +319,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 10,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/celebration_hamper_gift_box.jpg"
+      "image_path": "/static/images/g7.PNG"
     }
   },
   {
@@ -336,7 +336,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 13,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/signature_pralines_gift_box.jpg"
+      "image_path": "/static/images/g8.PNG"
     }
   },
   {
@@ -353,7 +353,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 12,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/deluxe_nuts_berries_gift_box.jpg"
+      "image_path": "/static/images/g9.PNG"
     }
   },
   {
@@ -370,7 +370,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 17,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/tea_snacks_gift_box.jpg"
+      "image_path": "/static/images/g10.PNG"
     }
   },
   {
@@ -387,7 +387,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 20,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/exotic_fruits_gift_box.jpg"
+      "image_path": "/static/images/g1.PNG"
     }
   },
   {
@@ -404,7 +404,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 15,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/customized_gift_box.jpg"
+      "image_path": "/static/images/g12.PNG"
     }
   },
   {
@@ -421,7 +421,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 7,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/veg_puff.jpg"
+      "image_path": "/static/images/v1.PNG"
     }
   },
   {
@@ -438,7 +438,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 11,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/paneer_puff.jpg"
+      "image_path": "/static/images/v2.PNG"
     }
   },
   {
@@ -455,7 +455,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 8,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/chicken_puff.jpg"
+      "image_path": "/static/images/v3.PNG"
     }
   },
   {
@@ -472,7 +472,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 12,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/spinach_cheese_roll.jpg"
+      "image_path": "/static/images/v4.PNG"
     }
   },
   {
@@ -489,7 +489,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 18,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/corn_cheese_pocket.jpg"
+      "image_path": "/static/images/v5.PNG"
     }
   },
   {
@@ -506,7 +506,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 17,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/sausage_roll.jpg"
+      "image_path": "/static/images/v6.PNG"
     }
   },
   {
@@ -523,7 +523,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 14,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/mushroom_puff.jpg"
+      "image_path": "/static/images/v7.PNG"
     }
   },
   {
@@ -540,7 +540,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 9,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/egg_puff.jpg"
+      "image_path": "/static/images/v8.PNG"
     }
   },
   {
@@ -557,7 +557,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 19,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/vegetable_patty.jpg"
+      "image_path": "/static/images/v9.PNG"
     }
   },
   {
@@ -574,7 +574,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 20,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/cheese_garlic_bread_stick.jpg"
+      "image_path": "/static/images/v10.PNG"
     }
   },
   {
@@ -591,7 +591,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 12,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/pizza_puff.jpg"
+      "image_path": "/static/images/v11.PNG"
     }
   },
   {
@@ -608,7 +608,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 17,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/mini_quiche.jpg"
+      "image_path": "/static/images/v12.PNG"
     }
   },
   {
@@ -625,7 +625,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 20,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/white_bread_loaf.jpg"
+      "image_path": "/static/images/b1.PNG"
     }
   },
   {
@@ -642,7 +642,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 14,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/whole_wheat_bread_loaf.jpg"
+      "image_path": "/static/images/b2.PNG"
     }
   },
   {
@@ -659,7 +659,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 16,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/multigrain_bread_loaf.jpg"
+      "image_path": "/static/images/b3.PNG"
     }
   },
   {
@@ -676,7 +676,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 8,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/brown_bread_loaf.jpg"
+      "image_path": "/static/images/b4.PNG"
     }
   },
   {
@@ -693,7 +693,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 18,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/garlic_bread_loaf.jpg"
+      "image_path": "/static/images/b5.PNG"
     }
   },
   {
@@ -710,7 +710,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/baguette.jpg"
+      "image_path": "/static/images/b12.PNG"
     }
   },
   {
@@ -727,7 +727,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 15,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/ciabatta.jpg"
+      "image_path": "/static/images/b6.PNG"
     }
   },
   {
@@ -744,7 +744,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 16,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/focaccia_bread.jpg"
+      "image_path": "/static/images/b7.PNG"
     }
   },
   {
@@ -761,7 +761,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 8,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/brioche_loaf.jpg"
+      "image_path": "/static/images/b8.PNG"
     }
   },
   {
@@ -778,7 +778,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 8,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/sourdough_bread.jpg"
+      "image_path": "/static/images/b9.PNG"
     }
   },
   {
@@ -795,7 +795,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 5,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/pav_buns.jpg"
+      "image_path": "/static/images/b10.PNG"
     }
   },
   {
@@ -812,7 +812,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/dinner_rolls.jpg"
+      "image_path": "/static/images/b11.PNG"
     }
   },
   {
@@ -829,7 +829,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 19,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/vanilla_cream_roll.jpg"
+      "image_path": "/static/images/r1.PNG"
     }
   },
   {
@@ -846,7 +846,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 10,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/chocolate_cream_roll.jpg"
+      "image_path": "/static/images/r2.PNG"
     }
   },
   {
@@ -863,7 +863,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 12,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/strawberry_cream_roll.jpg"
+      "image_path": "/static/images/r3.PNG"
     }
   },
   {
@@ -880,7 +880,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 19,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/blueberry_cream_roll.jpg"
+      "image_path": "/static/images/r12.PNG"
     }
   },
   {
@@ -897,7 +897,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 13,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/mango_cream_roll.jpg"
+      "image_path": "/static/images/r4.PNG"
     }
   },
   {
@@ -914,7 +914,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/coffee_cream_roll.jpg"
+      "image_path": "/static/images/r5.PNG"
     }
   },
   {
@@ -931,7 +931,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 18,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/black_forest_cream_roll.jpg"
+      "image_path": "/static/images/r6.PNG"
     }
   },
   {
@@ -948,7 +948,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 5,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/red_velvet_cream_roll.jpg"
+      "image_path": "/static/images/r7.PNG"
     }
   },
   {
@@ -965,7 +965,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 11,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/pineapple_cream_roll.jpg"
+      "image_path": "/static/images/r8.PNG"
     }
   },
   {
@@ -982,7 +982,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 14,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/butterscotch_cream_roll.jpg"
+      "image_path": "/static/images/r9.PNG"
     }
   },
   {
@@ -999,7 +999,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 16,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/oreo_cream_roll.jpg"
+      "image_path": "/static/images/r10.PNG"
     }
   },
   {
@@ -1016,7 +1016,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 12,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/mixed_fruit_cream_roll.jpg"
+      "image_path": "/static/images/r11.PNG"
     }
   },
   {
@@ -1033,7 +1033,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 7,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/classic_salted_potato_chips.jpg"
+      "image_path": "/static/images/n1.PNG"
     }
   },
   {
@@ -1050,7 +1050,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 15,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/masala_potato_chips.jpg"
+      "image_path": "/static/images/n2.PNG"
     }
   },
   {
@@ -1067,7 +1067,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 11,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/peri_peri_potato_chips.jpg"
+      "image_path": "/static/images/n3.PNG"
     }
   },
   {
@@ -1084,7 +1084,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 15,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/sour_cream_onion_chips.jpg"
+      "image_path": "/static/images/n4.PNG"
     }
   },
   {
@@ -1101,7 +1101,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 17,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/barbecue_chips.jpg"
+      "image_path": "/static/images/n5.PNG"
     }
   },
   {
@@ -1118,7 +1118,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/tomato_tango_chips.jpg"
+      "image_path": "/static/images/n6.PNG"
     }
   },
   {
@@ -1135,7 +1135,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 5,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/cheese_flavored_chips.jpg"
+      "image_path": "/static/images/n7.PNG"
     }
   },
   {
@@ -1152,7 +1152,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/jalapeno_potato_chips.jpg"
+      "image_path": "/static/images/n8.PNG"
     }
   },
   {
@@ -1169,7 +1169,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 17,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/sweet_chili_chips.jpg"
+      "image_path": "/static/images/n9.PNG"
     }
   },
   {
@@ -1186,7 +1186,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 15,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/multigrain_chips.jpg"
+      "image_path": "/static/images/n10.PNG"
     }
   },
   {
@@ -1203,7 +1203,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 7,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/banana_chips.jpg"
+      "image_path": "/static/images/n11.PNG"
     }
   },
   {
@@ -1220,7 +1220,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/tapioca_chips.jpg"
+      "image_path": "/static/images/n12.PNG"
     }
   },
   {
@@ -1237,7 +1237,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 11,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/milk_chocolate_bar.jpg"
+      "image_path": "/static/images/m1.PNG"
     }
   },
   {
@@ -1254,7 +1254,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 14,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/dark_chocolate_bar.jpg"
+      "image_path": "/static/images/m2.PNG"
     }
   },
   {
@@ -1271,7 +1271,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/white_chocolate_bar.jpg"
+      "image_path": "/static/images/m3.PNG"
     }
   },
   {
@@ -1288,7 +1288,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 7,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/hazelnut_chocolate.jpg"
+      "image_path": "/static/images/m4.PNG"
     }
   },
   {
@@ -1305,7 +1305,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 10,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/almond_chocolate.jpg"
+      "image_path": "/static/images/m5.PNG"
     }
   },
   {
@@ -1322,7 +1322,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 6,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/fruit_nut_chocolate.jpg"
+      "image_path": "/static/images/m6.PNG"
     }
   },
   {
@@ -1339,7 +1339,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 12,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/caramel_filled_chocolate.jpg"
+      "image_path": "/static/images/m7.PNG"
     }
   },
   {
@@ -1356,7 +1356,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 16,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/mint_chocolate.jpg"
+      "image_path": "/static/images/m8.PNG"
     }
   },
   {
@@ -1373,7 +1373,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 5,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/truffle_chocolate.jpg"
+      "image_path": "/static/images/m9.PNG"
     }
   },
   {
@@ -1390,7 +1390,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 19,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/praline_chocolate.jpg"
+      "image_path": "/static/images/m1.PNG"
     }
   },
   {
@@ -1407,7 +1407,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 14,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/orange_flavored_chocolate.jpg"
+      "image_path": "/static/images/m11.PNG"
     }
   },
   {
@@ -1424,7 +1424,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 14,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/coffee_flavored_chocolate.jpg"
+      "image_path": "/static/images/m12.PNG"
     }
   },
   {
@@ -1441,7 +1441,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 17,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/milk_rusk.jpg"
+      "image_path": "/static/images/k1.PNG"
     }
   },
   {
@@ -1458,7 +1458,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 11,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/elaichi_rusk.jpg"
+      "image_path": "/static/images/k2.PNG"
     }
   },
   {
@@ -1475,7 +1475,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 10,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/suji_rusk.jpg"
+      "image_path": "/static/images/k3.PNG"
     }
   },
   {
@@ -1492,7 +1492,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 15,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/atta_rusk.jpg"
+      "image_path": "/static/images/k4.PNG"
     }
   },
   {
@@ -1509,7 +1509,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 7,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/butter_rusk.jpg"
+      "image_path": "/static/images/k5.PNG"
     }
   },
   {
@@ -1526,7 +1526,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 14,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/jeera_rusk.jpg"
+      "image_path": "/static/images/k6.PNG"
     }
   },
   {
@@ -1543,7 +1543,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 8,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/almond_rusk.jpg"
+      "image_path": "/static/images/k7.PNG"
     }
   },
   {
@@ -1560,7 +1560,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 17,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/cashew_rusk.jpg"
+      "image_path": "/static/images/k8.PNG"
     }
   },
   {
@@ -1577,7 +1577,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 11,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/multigrain_rusk.jpg"
+      "image_path": "/static/images/k9.PNG"
     }
   },
   {
@@ -1594,7 +1594,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 14,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/honey_rusk.jpg"
+      "image_path": "/static/images/k10.PNG"
     }
   },
   {
@@ -1611,7 +1611,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 19,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/chocolate_rusk.jpg"
+      "image_path": "/static/images/k11.PNG"
     }
   },
   {
@@ -1628,7 +1628,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 15,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/coconut_rusk.jpg"
+      "image_path": "/static/images/k12.PNG"
     }
   },
   {
@@ -1645,7 +1645,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 18,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/chocolate_chip_muffin.jpg"
+      "image_path": "/static/images/f1.PNG"
     }
   },
   {
@@ -1662,7 +1662,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 9,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/blueberry_muffin.jpg"
+      "image_path": "/static/images/f2.PNG"
     }
   },
   {
@@ -1679,7 +1679,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 16,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/banana_walnut_muffin.jpg"
+      "image_path": "/static/images/f3.PNG"
     }
   },
   {
@@ -1696,7 +1696,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 7,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/double_chocolate_muffin.jpg"
+      "image_path": "/static/images/f4.PNG"
     }
   },
   {
@@ -1713,7 +1713,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 11,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/red_velvet_muffin.jpg"
+      "image_path": "/static/images/f5.PNG"
     }
   },
   {
@@ -1730,7 +1730,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 15,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/lemon_poppy_seed_muffin.jpg"
+      "image_path": "/static/images/f6.PNG"
     }
   },
   {
@@ -1747,7 +1747,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 5,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/classic_plum_cake.jpg"
+      "image_path": "/static/images/f7.PNG"
     }
   },
   {
@@ -1764,7 +1764,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 20,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/rich_dry_fruit_cake.jpg"
+      "image_path": "/static/images/f8.PNG"
     }
   },
   {
@@ -1781,7 +1781,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 8,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/tropical_fruit_cake.jpg"
+      "image_path": "/static/images/f9.PNG"
     }
   },
   {
@@ -1798,7 +1798,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 13,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/dates_walnut_cake.jpg"
+      "image_path": "/static/images/f10.PNG"
     }
   },
   {
@@ -1815,7 +1815,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 8,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/orange_marmalade_cake.jpg"
+      "image_path": "/static/images/f11.PNG"
     }
   },
   {
@@ -1832,7 +1832,7 @@
       "weight_kg": "1.00",
       "quantity_in_stock": 19,
       "is_wishlisted": false,
-      "image_path": "/static/images/products/christmas_special_fruit_cake.jpg"
+      "image_path": "/static/images/f12.PNG"
     }
   }
 ]

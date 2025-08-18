@@ -1,10 +1,12 @@
 .product-detail {
-    font-family: 'Poppins', sans-serif;
+     font-family: "League Spartan", sans-serif;
     padding: 20px;
 }
 
 .product-wrapper {
     display: flex;
+    width:80%;
+    margin: auto;
     gap: 30px;
 }
 
@@ -32,6 +34,7 @@
 .product-desc {
     color: #333;
     margin-bottom: 15px;
+    font-size: 24px;
 }
 
 .price {
@@ -52,6 +55,7 @@
 .weight-btn {
     background: #fff;
     border: 1px solid #ccc;
+    border-radius: 5px;
     padding: 6px 12px;
     margin: 0 5px;
     cursor: pointer;
@@ -70,16 +74,22 @@
     display: flex;
     align-items: center;
     gap: 5px;
+    border: 1px solid black;
+    width:20%;
+    padding-left: 20px;
+    margin-top: 20px;
 }
 
 .qty-btn {
-    background: #ffb900;
+    background: none;
     border: none;
     padding: 6px 10px;
     cursor: pointer;
+    font-size: 12px;
 }
 
 #quantity {
+    border:none;
     width: 50px;
     text-align: center;
 }
@@ -131,6 +141,7 @@
     padding: 10px;
     background: #f9f9f9;
     border-radius: 6px;
+    font-size: 22px;
 }
 .related {
     margin-top: 40px;
@@ -276,4 +287,36 @@
     font-size: 13px;
     margin-top: 10px;
     font-style: italic;
+}
+@media (min-width: 320px) and (max-width: 374px) {
+    .product-wrapper{
+        flex-wrap: wrap;
+    }
+    .product-image img{
+        width:260px;
+    }
+}
+@media (min-width: 374px) and (max-width: 424px) {
+    .product-wrapper{
+        flex-wrap: wrap;
+    }
+    .product-image img{
+        width:360px;
+    }
+}
+@media (min-width: 424px) and (max-width: 599px) {
+    .product-wrapper{
+        flex-wrap: wrap;
+    }
+    .product-image img{
+        width:400px;
+    }
+}
+@media (min-width: 599px) and (max-width: 767px) {
+    .product-wrapper{
+       flex-direction: column;
+    }
+    .product-image img{
+        width:460px;
+    }
 }

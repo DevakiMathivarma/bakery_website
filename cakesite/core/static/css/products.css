@@ -9,8 +9,10 @@
 }
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 1.8rem;
+    width:80%;
+    margin:auto;
 }
 .category-card {
     position: relative;
@@ -36,4 +38,10 @@
     background: rgba(255, 221, 153, 0.9);
     padding: 0.5rem;
     text-align: center;
+}
+@media (min-width: 320px) and (max-width: 374px) {
+    .grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    margin-left: -1px;
+}
 }
